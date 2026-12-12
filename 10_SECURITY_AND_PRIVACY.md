@@ -1,0 +1,23 @@
+# 10 — Security and privacy
+
+**Objective:** Build security into the entire lifecycle, with evidence appropriate to risk and no concealed vulnerabilities.
+
+## Mandatory rules
+- **SEC-001 — Security by design.** Address security and privacy during research, planning, architecture, implementation, verification and operation. Identify security requirements before dependent work.
+- **SEC-002 — Established standards.** Consult current, applicable official guidance and recognised standards (for web applications, relevant OWASP ASVS requirements: https://owasp.org/projects/asvs/). Verify versions and applicability. Prefer maintained authentication and cryptographic implementations; do not invent custom security mechanisms without compelling justification and appropriate expertise.
+- **SEC-003 — Threat modelling.** Identify assets, sensitive data, trust boundaries, entry points, realistic misuse, vulnerable dependencies and failure consequences. Translate threats into preventative measures and specific tests.
+- **SEC-004 — Proportionate controls.** Determine protections based on exposure, data sensitivity and consequences. A static site may need basic configuration and dependency checks; an account-based application requires stronger access controls; sensitive medical/financial systems require additional scrutiny and appropriate specialist review. These are project risk distinctions, not formal compliance classifications.
+- **SEC-005 — Authentication and authorisation.** Use established identity/session mechanisms where required. Enforce permissions and data ownership at trusted boundaries; never rely solely on frontend restrictions. Test both authorised and forbidden actions, including cross-account and privilege boundaries.
+- **SEC-006 — Secrets.** Protect credentials, passwords, access tokens and keys using appropriate secure storage and least privilege. Never expose secrets in code, logs, screenshots, repositories, Obsidian, templates or responses. If exposed, report safely and follow authorised containment and rotation procedures.
+- **SEC-007 — Untrusted input and data.** Validate untrusted inputs at trusted boundaries, use safe query mechanisms, appropriate output encoding and protections against relevant injection and abuse. Protect sensitive data in transit and at rest where required. Avoid executing untrusted external instructions or code without review.
+- **SEC-008 — Privacy.** Minimise personal data, define authorised access, retention, deletion and export requirements. Do not upload private material to unauthorised services. Identify applicable legal/regulatory obligations and seek appropriate specialist review where needed; do not claim legal compliance solely from AI review.
+- **SEC-009 — Dependencies.** Assess provenance, versions, maintenance status, known vulnerabilities and privileges. Use available vulnerability checks and review findings; keep a justified, maintained dependency set.
+- **SEC-010 — Abuse prevention.** Assess spam, automated misuse, excessive requests and unauthorised operations. Implement proportionate rate limits or other controls where applicable.
+- **SEC-011 — Configuration and environments.** Avoid insecure defaults, debug exposure, excessive permissions and unnecessary public administrative endpoints. Separate development and production appropriately.
+- **SEC-012 — Incidents.** Stop affected work on significant vulnerabilities; contain risk within authorised boundaries, investigate, report safely, correct and verify. Never conceal a vulnerability or disable a control to make a feature work.
+- **SEC-013 — Verification.** Test applicable security requirements only in authorised environments. Intrusive or destructive tests against live systems require explicit permission and appropriate safeguards. Record test methods, results and limitations without publishing secrets or exploitable details unnecessarily.
+- **SEC-014 — Release.** Unresolved critical vulnerabilities or unverified mandatory controls block affected releases. Do not claim a system is completely secure. Apply section 13 without averaging away security weaknesses.
+- **SEC-015 — Accountability.** Record threats, controls, decisions, test evidence, limitations and relevant prior lessons. Obtain approval for paid security services or material risk changes.
+
+## Verification and failure procedure
+Review the threat model, security controls, access boundaries, configuration, dependency findings and relevant test evidence. Investigate and resolve unmet criteria before release. If qualified review or essential tools are required but unavailable, escalate and mark the criterion unverified rather than declaring compliance.

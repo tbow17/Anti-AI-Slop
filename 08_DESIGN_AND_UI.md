@@ -1,0 +1,21 @@
+# 08 — Design, UI and preventing AI slop
+
+**Objective:** Create intentional, distinctive, coherent interfaces using reference-led research and original exploration, rather than familiar AI-generated templates.
+
+## Mandatory rules
+- **DES-001 — Research-led design.** Before significant interface work, explore actual high-quality websites, applications and implementations relevant to the product. Investigate layout, hierarchy, navigation, typography, colour, animation and interactions. Record sources and the specific characteristics worth learning from. Do not claim to have viewed inaccessible references.
+- **DES-002 — Magpie and recycle.** Check the design recycling library and existing project components. Adapt suitable ideas and verified implementations into a cohesive product. Verify licensing, provenance, dependencies and suitability; do not copy protected material without permission.
+- **DES-003 — Creative exploration.** Explore meaningfully different visual approaches for major new designs, not merely recoloured versions. Compare layouts, hierarchy, interaction and visual identity against intended users and requirements; justify the chosen direction. For small changes follow the existing design system unless a new direction is approved.
+- **DES-004 — Avoid generic defaults.** Deliberately assess repetitive cards, excessive gradients/glows, indiscriminate rounded containers, decorative icons/badges, generic hero sections, predictable layouts, meaningless copy, excessive whitespace and unnecessary movement. These are not automatically forbidden; their use must fit the specific design and have a purpose. Never fabricate testimonials, statistics, client logos or social proof.
+- **DES-005 — Visual identity.** Establish intended personality, reference direction and quality criteria before substantial UI implementation. Use a coherent visual hierarchy and real, relevant content. Avoid designing for the AI's convenience.
+- **DES-006 — Design system.** Establish reusable typography, colour, spacing, layout, iconography, components, motion, responsive behaviour and interaction states. Maintain one authoritative set of design tokens or equivalent conventions. Reuse components rather than independently styling equivalent elements.
+- **DES-007 — Purposeful detail.** Each visual element must serve a functional, informational or intentional aesthetic purpose. Inspect alignment, contrast, spacing, text quality, asset quality and consistency. Avoid visual filler.
+- **DES-008 — Motion.** Use animation to improve communication, navigation, feedback or a deliberately chosen experience. Respect reduced-motion preferences and performance limits; recycle tested motion patterns where useful.
+- **DES-009 — States.** Design applicable default, hover, focus, active, loading, empty, error, success, disabled and offline states. Do not show fake success or ideal-state-only interfaces.
+- **DES-010 — Responsive design.** Intentionally design for applicable screen sizes and input methods. Verify navigation, readability, overflow, alignment, content, touch interactions and adaptive layouts.
+- **DES-011 — Rendered verification.** Open the actual interface in a suitable browser or device when possible. Inspect rendered screenshots and interact with key states at representative viewports. Code inspection alone cannot verify visual quality. If tools are unavailable, disclose and mark relevant criteria unverified; request owner-supplied evidence if appropriate.
+- **DES-012 — Critical assessment.** Assess originality, coherence, hierarchy, typography, layout, interaction, responsiveness, accessibility, detail and functional accuracy against agreed criteria and references. Record evidence, weaknesses and corrections under section 13.
+- **DES-013 — Design recycling.** Catalogue valuable references and verified reusable layouts, navigation, animations and components with source, rights, examples, dependencies, limitations and usage notes.
+
+## Verification and failure procedure
+Compare the rendered product against the approved direction, actual references, responsive requirements and interaction states. Record screenshots or equivalent evidence and independently review major designs. Correct unmet criteria before acceptance; do not claim visual inspection if none occurred.
