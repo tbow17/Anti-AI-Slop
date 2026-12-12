@@ -22,3 +22,7 @@ standards throughout the development lifecycle.
 ## Version
 
 Version 1.0.0
+
+## Getting started
+
+Read [Prompt Engineering/00_READ_FIRST.md](Prompt%20Engineering/00_READ_FIRST.md) first. The 17 numbered standards, project templates and version history are in the `Prompt Engineering` folder. `AGENTS.md` and `CLAUDE.md` provide the same startup instructions for supported coding agents.
