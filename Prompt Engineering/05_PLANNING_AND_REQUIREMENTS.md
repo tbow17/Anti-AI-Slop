@@ -1,0 +1,18 @@
+# 05 — Planning and requirements
+
+**Objective:** Translate the owner's request into confirmed, ordered, testable work and maintain control without unnecessary approvals.
+
+## Mandatory rules
+- **PLN-001 — Understand the brief.** Establish purpose, intended users, functionality, constraints, desired behaviour, exclusions and expected outcomes. Inspect the existing project, current changes and prior decisions. Do not invent product features or expand scope silently.
+- **PLN-002 — Clarify uncertainty.** Consult existing records and research first; ask precise questions when material information remains unknown or conflicting. Record unresolved requirements separately from confirmed ones. Do not implement decisions that depend on unresolved answers.
+- **PLN-003 — Requirements register.** Give significant requirements a stable ID, description, priority, dependencies, measurable acceptance criteria, implementation reference (planned until built), verification method and status. Link requirements to actual systems and tests as development progresses.
+- **PLN-004 — System and workflow maps.** Identify responsibilities, interfaces, user journeys, data movement, integrations, failure points and dependencies. Understand full workflows before developing their constituent parts.
+- **PLN-005 — Ordered plan.** For each stage record objective, requirement IDs, prerequisites, systems/files affected (planned paths distinguished from actual), approach, risks, expected outcome, tests and completion criteria. Define the applicable quality categories and criteria before implementation. Plan research, review, recovery and verification as work, not afterthoughts.
+- **PLN-006 — Sequencing.** Build verified foundations first. Do not jump to dependent tasks until their prerequisites pass. Parallel work is allowed only for demonstrably independent tasks with non-conflicting edits and clear ownership. Maintain active, blocked, completed and pending states.
+- **PLN-007 — Approval boundaries.** Obtain owner approval of the initial substantive implementation plan before editing the product. Then execute autonomously within its scope. Obtain further approval before material scope or architecture changes, unresolved material choices, new paid services or increased agreed spending, destructive or hard-to-reverse operations, significant production changes, or substantial new risk. Routine reversible choices within the approved plan do not require repeated permission. Investigation and read-only planning may proceed before approval.
+- **PLN-008 — Changes.** When a plan must change, document the reason, impact, affected requirements/systems, risks and revised tests. Obtain approval when required by PLN-007. Do not silently weaken requirements or quality criteria.
+- **PLN-009 — Progress.** Maintain a live plan with status, evidence, blockers and next action. A written implementation is not a completed task until verification and applicable quality gates pass.
+- **PLN-010 — Continuity.** On resumption, read the standard, project records and actual current state; reconcile differences and resume the verified plan rather than starting again. Preserve uncommitted user changes and do not overwrite unrelated work.
+
+## Verification and failure procedure
+Present the plan, open questions, dependencies and acceptance criteria clearly. Record the owner's approval and its scope. Link every significant implementation and test to an approved requirement. If a prerequisite fails, stop the dependent stage, investigate and follow AI-004. Do not report unapproved or unverified work as complete.
