@@ -33,3 +33,9 @@ class RouterTests(unittest.TestCase):
         for i,name in enumerate(names,1):
             expected = f'UI-CRAFT-{i:02d}'
             self.assertTrue(any(e['id']==expected for e in m.search(name,category='component')), name)
+
+    def test_motion_external_resource_routes(self):
+        names = ["Lemo Opuscar","Manim","PixelFX","librosa","Video ShotCraft","Blender MCP","React Three Rapier"]
+        for i,name in enumerate(names,1):
+            expected = f'REF-MOTION-{i:02d}'
+            self.assertTrue(any(e['id']==expected for e in m.search(name,category='external-project')), name)

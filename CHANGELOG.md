@@ -1,3 +1,7 @@
+# Draft.8 — specialist motion and media references
+
+Added seven candidate repositories from the owner's RandomAI video link, with individual adoption cards, metadata, routing, licence leads and a search regression test. Upstream repository metadata checked; no code copied, installed or executed. Core unchanged.
+
 # Draft.7 — high-craft motion library
 
 Added 20 optional, individually indexed implementation recipes from the owner-supplied effect list, including state transitions, disclosure, feedback and decorative motion. Added manual routing, reduced-motion and interaction checks, and a regression test for retrieval. No mandatory core changes, frontend app, dependency or third-party code added. Draft.6 browser results do not cover these recipes.

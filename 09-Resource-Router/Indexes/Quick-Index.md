@@ -16,6 +16,7 @@ Open only the relevant group or path. For more options, search the two JSON inde
 | Modal | 08-Frontend-Library/Components/Modals/native-dialog/README.md | Radix UI |
 | Layout | 08-Frontend-Library/Layouts/adaptive-grid/README.md | Every Layout |
 | Motion | 08-Frontend-Library/Animations/Craft-Effects.md | Motion, React Bits, Magic UI |
+| Video, 3D, physics or audio-synchronised motion | 04-Resource-Bank/External-Resources/Candidates/Motion-Graphics/README.md | Lemo Opuscar, Manim, PixelFX, librosa, Video ShotCraft, Blender MCP, React Three Rapier |
 | Icons and logos | 08-Frontend-Library/Assets/Icons/; 08-Frontend-Library/Assets/Logos/ | Lucide, Simple Icons (trademarks), Iconify |
 | Photos/fonts | 04-Resource-Bank/Resource-Index.json | Unsplash, Pexels, Google Fonts |
 | Review/recovery | 04-Resource-Bank/Skills/Engineering/independent-review.md; 04-Resource-Bank/Skills/Engineering/session-recovery.md | Local verifier |

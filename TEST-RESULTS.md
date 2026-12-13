@@ -1,3 +1,7 @@
+# Draft.8 update — 13 December 2026
+
+Seven external motion/media references added. Upstream repository metadata, duplicate IDs/URLs, new local paths, equivalent search ranking and updated manifest hashes checked. Python regression added, not executed in the connector environment. No upstream runtime, browser, security or licence audit claimed. Prior tests below retain their original scope.
+
 # Draft.7 update — 13 December 2026
 
 Added 20 implementation recipes, not runnable previews. Index metadata, target paths, catalogue links, search ranking (equivalent JavaScript implementation) and manifest hashes checked during the repository update. A Python routing regression test is included but was not executed in the connector environment. No new browser or app tests claimed; the historical Draft.6 audit below remains applicable to its original scope.

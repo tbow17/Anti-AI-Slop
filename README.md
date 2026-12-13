@@ -1,6 +1,6 @@
 # Anti-AI-Slop — V2
 
-**Version:** 2.0.0-draft.7 | Review candidate, not a validated production standard.
+**Version:** 2.0.0-draft.8 | Review candidate, not a validated production standard.
 
 A model-independent, technology-independent engineering operating framework. It combines concise operating rules, contextual standards, resource discovery, deliberate design and evidence-based verification. It applies to any software task, scaling obligations by actual characteristics and consequences rather than preset project categories.
 
@@ -53,3 +53,5 @@ The core, workflow, standards and initial local verification tooling are impleme
 ## Verification and motion expansion
 
 See [TEST-RESULTS.md](TEST-RESULTS.md) for local validation, a non-visual acceptance trial and remaining host-specific limitations. This is a file-based skill, not a website. UI resources are optional and only loaded for relevant work. Draft.7 adds 20 individually indexed high-craft motion recipes, with no change to the core.
+
+Draft.8 adds seven optional external motion/media project references and short adoption cards. No new dependencies, mandatory instructions or automatically installed integrations.
