@@ -10,4 +10,6 @@ Owner emphasis: verify that the intended animation actually triggers and ends. T
 
 Optional high-craft effects: when an interface benefits from motion, search by the actual interaction (e.g. checkbox check, text state swaps or toast open/close), or consult the short catalogue at `08-Frontend-Library/Animations/Craft-Effects.md`. Retrieve only the selected recipe. These are options, not mandatory effects; the static interface must work first.
 
+For specialist video, mathematical animation, pixel art, beat synchronisation, 3D rendering or physics, search the external-project index or consult `04-Resource-Bank/External-Resources/Candidates/Motion-Graphics/README.md` only when the brief calls for it. Do not install a specialist runtime to implement a simple interface effect.
+
 **END OF MODULE**
