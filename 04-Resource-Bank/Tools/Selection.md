@@ -1,0 +1,3 @@
+# Tool selection
+
+Choose the project's own maintained formatter, linter/type checker, test runner, secret and dependency scanner, browser automation and performance tools as applicable. Use official documentation and actual versions. Examples to investigate: Playwright/axe for browser checks, pytest for Python, native ecosystem formatters, Git for source recovery, pre-commit for optional local checks. Do not install or execute tools without authority; prefer already available tooling. Report inaccessible tools, exact commands, exit status and scope. No tool establishes visual originality or comprehensive security by itself.

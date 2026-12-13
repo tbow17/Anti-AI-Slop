@@ -1,0 +1,3 @@
+# Optional CLI
+
+Run `python <framework>/11-CLI/Commands/anti_ai_slop.py --help`. `find` searches local metadata. `doctor` checks framework integrity and resource indexes. `install` and `update` copy to a fresh explicit location only. `uninstall` gives manual removal instructions. `version` prints the version. `init`, `status`, `verify`, `advance`, `record`, `run`, `reopen` and `preflight` forward to the original verifier (`verify` maps to `check`). No network calls, shell installers or automatic package installation. Use Python 3.10+; no mandatory dependencies. If scripts unavailable use the manual workflow.
