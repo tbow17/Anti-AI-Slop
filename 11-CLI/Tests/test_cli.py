@@ -27,3 +27,9 @@ class RouterTests(unittest.TestCase):
     def test_no_resource_escapes_root(self):
         for e in m.entries():
             if 'path' in e: self.assertTrue((ROOT/e['path']).resolve().is_relative_to(ROOT.resolve()))
+
+    def test_craft_effect_routes(self):
+        names = ["3D tilt","Number pop-in","Text state swaps","Confetti burst","Gooey plus reveal","Icon swap","Success check","Avatar group hover","Card stack hover","Error state shake","Input clear with dissolve","Skeleton loader and reveal","Text reveal","Shimmer text","Organic shimmer","Dropdown menu morph","Toast open/close","Like button","Learn more hover","Checkbox check"]
+        for i,name in enumerate(names,1):
+            expected = f'UI-CRAFT-{i:02d}'
+            self.assertTrue(any(e['id']==expected for e in m.search(name,category='component')), name)

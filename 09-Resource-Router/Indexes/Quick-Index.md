@@ -15,7 +15,7 @@ Open only the relevant group or path. For more options, search the two JSON inde
 | Forms | 08-Frontend-Library/Components/Forms/labelled-field/README.md | Radix UI, MDN |
 | Modal | 08-Frontend-Library/Components/Modals/native-dialog/README.md | Radix UI |
 | Layout | 08-Frontend-Library/Layouts/adaptive-grid/README.md | Every Layout |
-| Motion | 08-Frontend-Library/Animations/Micro-Interactions/underline-link/README.md | Motion, React Bits, Magic UI |
+| Motion | 08-Frontend-Library/Animations/Craft-Effects.md | Motion, React Bits, Magic UI |
 | Icons and logos | 08-Frontend-Library/Assets/Icons/; 08-Frontend-Library/Assets/Logos/ | Lucide, Simple Icons (trademarks), Iconify |
 | Photos/fonts | 04-Resource-Bank/Resource-Index.json | Unsplash, Pexels, Google Fonts |
 | Review/recovery | 04-Resource-Bank/Skills/Engineering/independent-review.md; 04-Resource-Bank/Skills/Engineering/session-recovery.md | Local verifier |

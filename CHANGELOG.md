@@ -1,3 +1,7 @@
+# Draft.7 — high-craft motion library
+
+Added 20 optional, individually indexed implementation recipes from the owner-supplied effect list, including state transitions, disclosure, feedback and decorative motion. Added manual routing, reduced-motion and interaction checks, and a regression test for retrieval. No mandatory core changes, frontend app, dependency or third-party code added. Draft.6 browser results do not cover these recipes.
+
 # Draft.6 — headless reliability audit
 
 Removed the standalone gallery and its demo-only test; retained the optional component library. Tightened snapshot, risk-change, review, resource-integrity and evidence checks; added a non-visual workflow trial and regression coverage. No UI is required. See TEST-RESULTS.md for tested scope.

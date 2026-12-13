@@ -1,3 +1,7 @@
+# Draft.7 update — 13 December 2026
+
+Added 20 implementation recipes, not runnable previews. Index metadata, target paths, catalogue links, search ranking (equivalent JavaScript implementation) and manifest hashes checked during the repository update. A Python routing regression test is included but was not executed in the connector environment. No new browser or app tests claimed; the historical Draft.6 audit below remains applicable to its original scope.
+
 # Draft.6 reliability audit — 12 December 2026
 
 ## Scope
