@@ -1,0 +1,1219 @@
+[
+  {
+    "id": "UI-BTN-01",
+    "name": "Primary action button",
+    "category": "component",
+    "purpose": "A native button with distinct hover, focus and disabled states.",
+    "tags": [
+      "button",
+      "primary",
+      "action",
+      "CTA",
+      "CSS",
+      "hover",
+      "form"
+    ],
+    "path": "Components/Buttons/primary-action/README.md",
+    "preview": "Components/Buttons/primary-action/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; not independently accessibility or production certified."
+  },
+  {
+    "id": "UI-NAV-01",
+    "name": "Wrapping navigation",
+    "category": "component",
+    "purpose": "A simple responsive navigation with visible links and current-page semantics.",
+    "tags": [
+      "navigation",
+      "menu",
+      "responsive",
+      "header",
+      "mobile",
+      "links"
+    ],
+    "path": "Components/Navigation/responsive-links/README.md",
+    "preview": "Components/Navigation/responsive-links/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; not independently accessibility or production certified."
+  },
+  {
+    "id": "UI-FORM-01",
+    "name": "Labelled input and validation",
+    "category": "component",
+    "purpose": "Native labelled email field with help, validation and honest local feedback.",
+    "tags": [
+      "form",
+      "input",
+      "email",
+      "label",
+      "validation",
+      "accessibility"
+    ],
+    "path": "Components/Forms/labelled-field/README.md",
+    "preview": "Components/Forms/labelled-field/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; not independently accessibility or production certified."
+  },
+  {
+    "id": "UI-CARD-01",
+    "name": "Content card",
+    "category": "component",
+    "purpose": "A semantic article with an ordinary link and no invented social proof.",
+    "tags": [
+      "card",
+      "article",
+      "content",
+      "component",
+      "responsive"
+    ],
+    "path": "Components/Cards/content-card/README.md",
+    "preview": "Components/Cards/content-card/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; not independently accessibility or production certified."
+  },
+  {
+    "id": "UI-MODAL-01",
+    "name": "Native dialog",
+    "category": "component",
+    "purpose": "A native modal using showModal, Escape and return focus.",
+    "tags": [
+      "modal",
+      "dialog",
+      "popup",
+      "focus",
+      "keyboard"
+    ],
+    "path": "Components/Modals/native-dialog/README.md",
+    "preview": "Components/Modals/native-dialog/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; not independently accessibility or production certified."
+  },
+  {
+    "id": "UI-LOAD-01",
+    "name": "Loading status region",
+    "category": "component",
+    "purpose": "A visible status region with motion-independent feedback.",
+    "tags": [
+      "loading",
+      "spinner",
+      "status",
+      "progress",
+      "reduced",
+      "motion"
+    ],
+    "path": "Components/Loading-States/status-region/README.md",
+    "preview": "Components/Loading-States/status-region/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; not independently accessibility or production certified."
+  },
+  {
+    "id": "UI-LAYOUT-01",
+    "name": "Adaptive content grid",
+    "category": "component",
+    "purpose": "Content-sized responsive grid with semantic items.",
+    "tags": [
+      "layout",
+      "grid",
+      "CSS",
+      "responsive",
+      "cards",
+      "columns"
+    ],
+    "path": "Layouts/adaptive-grid/README.md",
+    "preview": "Layouts/adaptive-grid/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; not independently accessibility or production certified."
+  },
+  {
+    "id": "UI-MOTION-01",
+    "name": "Underline micro-interaction",
+    "category": "component",
+    "purpose": "A restrained link underline transition with reduced-motion fallback.",
+    "tags": [
+      "animation",
+      "micro",
+      "interaction",
+      "hover",
+      "link",
+      "CSS",
+      "reduced",
+      "motion"
+    ],
+    "path": "Animations/Micro-Interactions/underline-link/README.md",
+    "preview": "Animations/Micro-Interactions/underline-link/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; not independently accessibility or production certified."
+  },
+  {
+    "id": "UI-ICON-01",
+    "name": "Check mark",
+    "category": "asset",
+    "purpose": "Original generic SVG example, adapt with appropriate accessible naming.",
+    "tags": [
+      "icon",
+      "SVG",
+      "check",
+      "success"
+    ],
+    "path": "Assets/Icons/check.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Logo is a placeholder only, not a unique or trademark-cleared identity; never imply endorsement."
+  },
+  {
+    "id": "UI-ICON-02",
+    "name": "Directional arrow",
+    "category": "asset",
+    "purpose": "Original generic SVG example, adapt with appropriate accessible naming.",
+    "tags": [
+      "icon",
+      "SVG",
+      "arrow",
+      "navigation"
+    ],
+    "path": "Assets/Icons/arrow.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Logo is a placeholder only, not a unique or trademark-cleared identity; never imply endorsement."
+  },
+  {
+    "id": "UI-LOGO-01",
+    "name": "Abstract placeholder mark",
+    "category": "asset",
+    "purpose": "Original generic SVG example, adapt with appropriate accessible naming.",
+    "tags": [
+      "logo",
+      "mark",
+      "SVG",
+      "placeholder",
+      "branding"
+    ],
+    "path": "Assets/Logos/abstract-placeholder.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Logo is a placeholder only, not a unique or trademark-cleared identity; never imply endorsement."
+  },
+  {
+    "id": "UI-DISC-01",
+    "name": "Disclosure navigation",
+    "category": "component",
+    "purpose": "Responsive toggle for secondary navigation.",
+    "tags": [
+      "navigation",
+      "menu",
+      "disclosure",
+      "mobile",
+      "keyboard"
+    ],
+    "path": "Components/Navigation/disclosure/README.md",
+    "preview": "Components/Navigation/disclosure/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-FAQ-01",
+    "name": "Native FAQ disclosure",
+    "category": "component",
+    "purpose": "Optional detail using native details and summary.",
+    "tags": [
+      "FAQ",
+      "accordion",
+      "disclosure",
+      "details",
+      "keyboard"
+    ],
+    "path": "Components/Cards/disclosure-faq/README.md",
+    "preview": "Components/Cards/disclosure-faq/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-STEP-01",
+    "name": "Quantity control",
+    "category": "component",
+    "purpose": "Integer quantity with explicit bounds and local feedback.",
+    "tags": [
+      "button",
+      "quantity",
+      "stepper",
+      "cart",
+      "form",
+      "numeric"
+    ],
+    "path": "Components/Buttons/quantity-stepper/README.md",
+    "preview": "Components/Buttons/quantity-stepper/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-ERR-01",
+    "name": "Recoverable form error",
+    "category": "component",
+    "purpose": "Specific validation feedback and preserved input.",
+    "tags": [
+      "form",
+      "validation",
+      "error",
+      "status",
+      "input",
+      "recovery"
+    ],
+    "path": "Components/Forms/inline-error/README.md",
+    "preview": "Components/Forms/inline-error/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-FILTER-01",
+    "name": "Local search filter",
+    "category": "component",
+    "purpose": "Search sample items with count and empty recovery.",
+    "tags": [
+      "search",
+      "filter",
+      "list",
+      "empty",
+      "state",
+      "input",
+      "results"
+    ],
+    "path": "Components/Forms/local-filter/README.md",
+    "preview": "Components/Forms/local-filter/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-TABLE-01",
+    "name": "Responsive comparison table",
+    "category": "component",
+    "purpose": "Semantic table with labelled scroll region.",
+    "tags": [
+      "table",
+      "comparison",
+      "data",
+      "responsive",
+      "scroll"
+    ],
+    "path": "Components/Tables/comparison/README.md",
+    "preview": "Components/Tables/comparison/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-TABS-01",
+    "name": "Manual-activation tabs",
+    "category": "component",
+    "purpose": "Keyboard-navigable peer views with manual activation.",
+    "tags": [
+      "tabs",
+      "navigation",
+      "ARIA",
+      "keyboard",
+      "panels"
+    ],
+    "path": "Components/Navigation/manual-tabs/README.md",
+    "preview": "Components/Navigation/manual-tabs/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-PROGRESS-01",
+    "name": "Measured progress",
+    "category": "component",
+    "purpose": "Progress indicator tied to explicit local steps.",
+    "tags": [
+      "progress",
+      "loading",
+      "status",
+      "step",
+      "feedback"
+    ],
+    "path": "Components/Loading-States/real-progress/README.md",
+    "preview": "Components/Loading-States/real-progress/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-EMPTY-01",
+    "name": "Empty state with recovery",
+    "category": "component",
+    "purpose": "An empty list with a working local add action.",
+    "tags": [
+      "empty",
+      "state",
+      "recovery",
+      "list",
+      "feedback"
+    ],
+    "path": "Components/Cards/empty-state/README.md",
+    "preview": "Components/Cards/empty-state/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-HERO-01",
+    "name": "Editorial feature introduction",
+    "category": "component",
+    "purpose": "Content-led split composition with a purposeful illustration.",
+    "tags": [
+      "hero",
+      "editorial",
+      "layout",
+      "headline",
+      "image",
+      "section"
+    ],
+    "path": "Sections/Heroes/editorial-feature/README.md",
+    "preview": "Sections/Heroes/editorial-feature/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-GAL-01",
+    "name": "Captioned figure gallery",
+    "category": "component",
+    "purpose": "Responsive artwork grid with meaningful captions.",
+    "tags": [
+      "gallery",
+      "images",
+      "grid",
+      "captions",
+      "responsive",
+      "illustration"
+    ],
+    "path": "Sections/Galleries/figure-grid/README.md",
+    "preview": "Sections/Galleries/figure-grid/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-PRICE-01",
+    "name": "Honest price comparison",
+    "category": "component",
+    "purpose": "Illustrative options without false discount or urgency.",
+    "tags": [
+      "pricing",
+      "comparison",
+      "plans",
+      "product",
+      "pricing"
+    ],
+    "path": "Sections/Pricing/simple-comparison/README.md",
+    "preview": "Sections/Pricing/simple-comparison/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-CONTACT-01",
+    "name": "Contact information section",
+    "category": "component",
+    "purpose": "Semantic contact channels and clear availability disclaimer.",
+    "tags": [
+      "contact",
+      "address",
+      "footer",
+      "information",
+      "layout"
+    ],
+    "path": "Sections/Contact/contact-details/README.md",
+    "preview": "Sections/Contact/contact-details/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-LAYOUT-02",
+    "name": "Content and contextual sidebar",
+    "category": "component",
+    "purpose": "Reading column with related in-page navigation.",
+    "tags": [
+      "layout",
+      "sidebar",
+      "article",
+      "responsive",
+      "reading"
+    ],
+    "path": "Layouts/content-sidebar/README.md",
+    "preview": "Layouts/content-sidebar/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-MOTION-02",
+    "name": "Tactile press feedback",
+    "category": "component",
+    "purpose": "Small reversible button movement and honest local action.",
+    "tags": [
+      "button",
+      "hover",
+      "press",
+      "animation",
+      "motion",
+      "feedback"
+    ],
+    "path": "Animations/Hover-Effects/feedback-press/README.md",
+    "preview": "Animations/Hover-Effects/feedback-press/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Example only; verify real project behavior and accessibility."
+  },
+  {
+    "id": "UI-ICON-03",
+    "name": "search",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; placeholder only, not a verified brand identity.",
+    "tags": [
+      "search",
+      "icon",
+      "magnifier"
+    ],
+    "path": "Assets/Icons/search.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check suitable accessible label in use; logo placeholders require owner approval and trademark checks."
+  },
+  {
+    "id": "UI-ICON-04",
+    "name": "close",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; placeholder only, not a verified brand identity.",
+    "tags": [
+      "close",
+      "icon",
+      "dismiss"
+    ],
+    "path": "Assets/Icons/close.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check suitable accessible label in use; logo placeholders require owner approval and trademark checks."
+  },
+  {
+    "id": "UI-ICON-05",
+    "name": "menu",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; placeholder only, not a verified brand identity.",
+    "tags": [
+      "menu",
+      "icon",
+      "navigation"
+    ],
+    "path": "Assets/Icons/menu.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check suitable accessible label in use; logo placeholders require owner approval and trademark checks."
+  },
+  {
+    "id": "UI-ICON-06",
+    "name": "plus",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; placeholder only, not a verified brand identity.",
+    "tags": [
+      "plus",
+      "icon",
+      "add"
+    ],
+    "path": "Assets/Icons/plus.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check suitable accessible label in use; logo placeholders require owner approval and trademark checks."
+  },
+  {
+    "id": "UI-ICON-07",
+    "name": "minus",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; placeholder only, not a verified brand identity.",
+    "tags": [
+      "minus",
+      "icon",
+      "remove"
+    ],
+    "path": "Assets/Icons/minus.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check suitable accessible label in use; logo placeholders require owner approval and trademark checks."
+  },
+  {
+    "id": "UI-LOGO-02",
+    "name": "monogram placeholder",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; placeholder only, not a verified brand identity.",
+    "tags": [
+      "logo",
+      "geometric",
+      "placeholder",
+      "mark"
+    ],
+    "path": "Assets/Logos/monogram-placeholder.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check suitable accessible label in use; logo placeholders require owner approval and trademark checks."
+  },
+  {
+    "id": "UI-LOGO-03",
+    "name": "orbit placeholder",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; placeholder only, not a verified brand identity.",
+    "tags": [
+      "logo",
+      "abstract",
+      "placeholder",
+      "mark"
+    ],
+    "path": "Assets/Logos/orbit-placeholder.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check suitable accessible label in use; logo placeholders require owner approval and trademark checks."
+  },
+  {
+    "id": "UI-BTN-04",
+    "name": "Editorial action family",
+    "category": "component",
+    "purpose": "Primary, outline and understated text actions; long-label alignment.",
+    "tags": [
+      "button",
+      "primary",
+      "secondary",
+      "CTA",
+      "centered",
+      "alignment",
+      "labels",
+      "focus"
+    ],
+    "path": "Components/Buttons/action-family/README.md",
+    "preview": "Components/Buttons/action-family/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Local illustrative example; verify real integration, accessibility and brand rights."
+  },
+  {
+    "id": "UI-BTN-05",
+    "name": "Icon with aligned label",
+    "category": "component",
+    "purpose": "Button with stable inline icon, centred text and restrained state change.",
+    "tags": [
+      "button",
+      "icon",
+      "alignment",
+      "center",
+      "typography",
+      "CTA",
+      "hover"
+    ],
+    "path": "Components/Buttons/icon-action/README.md",
+    "preview": "Components/Buttons/icon-action/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Local illustrative example; verify real integration, accessibility and brand rights."
+  },
+  {
+    "id": "UI-BTN-06",
+    "name": "Copy action with honest feedback",
+    "category": "component",
+    "purpose": "Clipboard action with explicit failure and recovery.",
+    "tags": [
+      "button",
+      "clipboard",
+      "copy",
+      "feedback",
+      "error",
+      "action"
+    ],
+    "path": "Components/Buttons/copy-control/README.md",
+    "preview": "Components/Buttons/copy-control/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Local illustrative example; verify real integration, accessibility and brand rights."
+  },
+  {
+    "id": "UI-BRAND-01",
+    "name": "Wordmark study",
+    "category": "component",
+    "purpose": "Original typography-based provisional identity study at actual sizes.",
+    "tags": [
+      "logo",
+      "wordmark",
+      "brand",
+      "identity",
+      "typography",
+      "favicon"
+    ],
+    "path": "Assets/Logos/wordmark-study/README.md",
+    "preview": "Assets/Logos/wordmark-study/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Local illustrative example; verify real integration, accessibility and brand rights."
+  },
+  {
+    "id": "UI-TYPE-01",
+    "name": "Typography role specimen",
+    "category": "component",
+    "purpose": "A readable hierarchy with editorial display, section heading, body, label and data.",
+    "tags": [
+      "typography",
+      "font",
+      "hierarchy",
+      "text",
+      "role",
+      "typography",
+      "scale"
+    ],
+    "path": "Assets/Typography/role-specimen/README.md",
+    "preview": "Assets/Typography/role-specimen/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Local illustrative example; verify real integration, accessibility and brand rights."
+  },
+  {
+    "id": "UI-COLOR-01",
+    "name": "Semantic palette specimen",
+    "category": "component",
+    "purpose": "Consistent neutral, action, focus, success and error roles in context.",
+    "tags": [
+      "colour",
+      "color",
+      "palette",
+      "tokens",
+      "semantic",
+      "consistency",
+      "contrast"
+    ],
+    "path": "Assets/Backgrounds/semantic-palette/README.md",
+    "preview": "Assets/Backgrounds/semantic-palette/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Local illustrative example; verify real integration, accessibility and brand rights."
+  },
+  {
+    "id": "UI-NAV-04",
+    "name": "Compact brand header",
+    "category": "component",
+    "purpose": "Wordmark, meaningful navigation and distinct next action without unnecessary badges.",
+    "tags": [
+      "header",
+      "navigation",
+      "logo",
+      "responsive",
+      "wordmark",
+      "action"
+    ],
+    "path": "Components/Headers/compact-brand-header/README.md",
+    "preview": "Components/Headers/compact-brand-header/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Local illustrative example; verify real integration, accessibility and brand rights."
+  },
+  {
+    "id": "UI-FLOW-01",
+    "name": "Concise entry with progressive detail",
+    "category": "component",
+    "purpose": "Specific first message, one action and logically connected details.",
+    "tags": [
+      "landing",
+      "hero",
+      "text",
+      "concise",
+      "first",
+      "impression",
+      "flow"
+    ],
+    "path": "Sections/Heroes/concise-entry/README.md",
+    "preview": "Sections/Heroes/concise-entry/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Local illustrative example; verify real integration, accessibility and brand rights."
+  },
+  {
+    "id": "UI-FLOW-02",
+    "name": "Task-led comparison",
+    "category": "component",
+    "purpose": "Connected choice and outcome using content instead of decorative cards.",
+    "tags": [
+      "product",
+      "comparison",
+      "flow",
+      "selection",
+      "user",
+      "journey"
+    ],
+    "path": "Sections/Product-Displays/task-comparison/README.md",
+    "preview": "Sections/Product-Displays/task-comparison/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Local illustrative example; verify real integration, accessibility and brand rights."
+  },
+  {
+    "id": "UI-MOTION-03",
+    "name": "Motion-safe visual disclosure",
+    "category": "component",
+    "purpose": "Real open/close state with verified optional entry feedback.",
+    "tags": [
+      "animation",
+      "disclosure",
+      "transition",
+      "motion",
+      "reduced",
+      "focus"
+    ],
+    "path": "Animations/Transitions/disclosure-transition/README.md",
+    "preview": "Animations/Transitions/disclosure-transition/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Local illustrative example; verify real integration, accessibility and brand rights."
+  },
+  {
+    "id": "UI-FLOW-03",
+    "name": "Editorial sequence",
+    "category": "component",
+    "purpose": "Related sections with changing composition, shared axis and one clear reading path.",
+    "tags": [
+      "editorial",
+      "layout",
+      "section",
+      "flow",
+      "composition",
+      "rhythm",
+      "whitespace"
+    ],
+    "path": "Layouts/editorial-sequence/README.md",
+    "preview": "Layouts/editorial-sequence/preview.html",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Local illustrative example; verify real integration, accessibility and brand rights."
+  },
+  {
+    "id": "UI-AS4-01",
+    "name": "arrow right",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; adapt and verify in context. Logo studies are not finished identities.",
+    "tags": [
+      "arrow",
+      "navigation",
+      "action",
+      "icon"
+    ],
+    "path": "Assets/Icons/arrow-right.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check actual size, accessible labelling and brand/trademark rights; never treat study marks as approved logos."
+  },
+  {
+    "id": "UI-AS4-02",
+    "name": "bookmark",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; adapt and verify in context. Logo studies are not finished identities.",
+    "tags": [
+      "bookmark",
+      "save",
+      "icon"
+    ],
+    "path": "Assets/Icons/bookmark.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check actual size, accessible labelling and brand/trademark rights; never treat study marks as approved logos."
+  },
+  {
+    "id": "UI-AS4-03",
+    "name": "compare",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; adapt and verify in context. Logo studies are not finished identities.",
+    "tags": [
+      "compare",
+      "lines",
+      "icon"
+    ],
+    "path": "Assets/Icons/compare.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check actual size, accessible labelling and brand/trademark rights; never treat study marks as approved logos."
+  },
+  {
+    "id": "UI-AS4-04",
+    "name": "chevron down",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; adapt and verify in context. Logo studies are not finished identities.",
+    "tags": [
+      "expand",
+      "disclosure",
+      "icon"
+    ],
+    "path": "Assets/Icons/chevron-down.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check actual size, accessible labelling and brand/trademark rights; never treat study marks as approved logos."
+  },
+  {
+    "id": "UI-AS4-05",
+    "name": "letterform study",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; adapt and verify in context. Logo studies are not finished identities.",
+    "tags": [
+      "provisional",
+      "logo",
+      "letterform",
+      "mark"
+    ],
+    "path": "Assets/Logos/letterform-study.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check actual size, accessible labelling and brand/trademark rights; never treat study marks as approved logos."
+  },
+  {
+    "id": "UI-AS4-06",
+    "name": "stacked lines study",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; adapt and verify in context. Logo studies are not finished identities.",
+    "tags": [
+      "provisional",
+      "logo",
+      "geometry",
+      "mark"
+    ],
+    "path": "Assets/Logos/stacked-lines-study.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check actual size, accessible labelling and brand/trademark rights; never treat study marks as approved logos."
+  },
+  {
+    "id": "UI-AS4-07",
+    "name": "paper line study",
+    "category": "asset",
+    "purpose": "Original illustrative SVG; adapt and verify in context. Logo studies are not finished identities.",
+    "tags": [
+      "texture",
+      "paper",
+      "pattern",
+      "SVG"
+    ],
+    "path": "Assets/Textures/paper-line-study.svg",
+    "technologies": [
+      "SVG"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Check actual size, accessible labelling and brand/trademark rights; never treat study marks as approved logos."
+  }
+]

@@ -1,0 +1,318 @@
+{
+  "phases": [
+    "Initialisation",
+    "Research",
+    "Planning",
+    "Design",
+    "Implementation",
+    "Verification",
+    "Review",
+    "Completion",
+    "Release"
+  ],
+  "flags": {
+    "significant_change": "Significant implementation, architectural or major interface change",
+    "visual_interface": "Human-facing visual interface",
+    "persistent_data": "Persistent or shared data",
+    "sensitive_data": "Personal/sensitive information",
+    "accounts_permissions": "Accounts, authentication or privileges",
+    "financial_consequence": "Payments or financial processing",
+    "external_integration": "External service or network dependency",
+    "existing_system": "Existing software or defect repair",
+    "performance_risk": "Meaningful performance/resource risk",
+    "release_operations": "Release or live environment",
+    "high_impact": "Safety-critical, regulated, irreversible or serious operational consequence"
+  },
+  "gates": [
+    {
+      "id": "INIT-01",
+      "phase": "Initialisation",
+      "title": "Core/phase fully retrieved in bounded reads, framework version verified; actual workspace and scope inspected",
+      "method": "manual",
+      "triggers": [],
+      "fresh": false,
+      "targets": []
+    },
+    {
+      "id": "INIT-02",
+      "phase": "Initialisation",
+      "title": "Execution mode, authority, objective, delivery target and risk triggers recorded",
+      "method": "manual",
+      "triggers": [],
+      "fresh": false,
+      "targets": []
+    },
+    {
+      "id": "RES-01",
+      "phase": "Research",
+      "title": "Existing implementations, resource bank, relevant sources and alternatives investigated proportionately",
+      "method": "manual",
+      "triggers": [],
+      "fresh": false,
+      "targets": []
+    },
+    {
+      "id": "RES-02",
+      "phase": "Research",
+      "title": "Material external prerequisites, unavailable tools and unknown facts identified",
+      "method": "manual",
+      "triggers": [],
+      "fresh": false,
+      "targets": []
+    },
+    {
+      "id": "PLAN-01",
+      "phase": "Planning",
+      "title": "Measurable acceptance criteria, methods, scope and stage dependencies established",
+      "method": "manual",
+      "triggers": [],
+      "fresh": false,
+      "targets": []
+    },
+    {
+      "id": "PLAN-02",
+      "phase": "Planning",
+      "title": "Architecture, data and integration decisions justified",
+      "method": "manual",
+      "triggers": [
+        "significant_change",
+        "persistent_data",
+        "external_integration",
+        "financial_consequence",
+        "accounts_permissions"
+      ],
+      "fresh": false,
+      "targets": []
+    },
+    {
+      "id": "PLAN-03",
+      "phase": "Planning",
+      "title": "Threat assessment and privacy/authority requirements established",
+      "method": "manual",
+      "triggers": [
+        "sensitive_data",
+        "accounts_permissions",
+        "financial_consequence",
+        "external_integration",
+        "high_impact"
+      ],
+      "fresh": false,
+      "targets": []
+    },
+    {
+      "id": "PLAN-04",
+      "phase": "Planning",
+      "title": "Representative performance requirements and measurement method established",
+      "method": "manual",
+      "triggers": [
+        "performance_risk"
+      ],
+      "fresh": false,
+      "targets": []
+    },
+    {
+      "id": "DES-01",
+      "phase": "Design",
+      "title": "Technical design and failure modes examined proportionately",
+      "method": "manual",
+      "triggers": [],
+      "fresh": false,
+      "targets": []
+    },
+    {
+      "id": "DES-02",
+      "phase": "Design",
+      "title": "Creative brief, actual references, meaningful alternatives where warranted, user journeys and accessibility approach",
+      "method": "manual",
+      "triggers": [
+        "visual_interface"
+      ],
+      "fresh": false,
+      "targets": []
+    },
+    {
+      "id": "BUILD-01",
+      "phase": "Implementation",
+      "title": "Implementation and source/diff checked; relevant code quality, data and security controls applied",
+      "method": "manual",
+      "triggers": [],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "BUILD-02",
+      "phase": "Implementation",
+      "title": "Existing behavior and unrelated work preserved; regression approach recorded",
+      "method": "manual",
+      "triggers": [
+        "existing_system"
+      ],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "TEST-01",
+      "phase": "Verification",
+      "title": "Actual acceptance/failure tests run and repeatable evidence preserved",
+      "method": "automated_or_manual",
+      "triggers": [],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "TEST-02",
+      "phase": "Verification",
+      "title": "Rendered and interaction checks, supported environment and accessibility scope verified",
+      "method": "automated_or_manual",
+      "triggers": [
+        "visual_interface"
+      ],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "TEST-UI-01",
+      "phase": "Verification",
+      "title": "Owner design checks considered: arrival clarity, concise copy, identity, action craft, typography, working motion, connected journey, coherent colour, distinctiveness; evidence and rationale recorded",
+      "method": "manual",
+      "triggers": [
+        "visual_interface"
+      ],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "TEST-03",
+      "phase": "Verification",
+      "title": "Data integrity, permissions, input and security checks relevant to risk performed",
+      "method": "automated_or_manual",
+      "triggers": [
+        "persistent_data",
+        "sensitive_data",
+        "accounts_permissions",
+        "financial_consequence",
+        "external_integration",
+        "high_impact"
+      ],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "TEST-04",
+      "phase": "Verification",
+      "title": "External integration checked to required scope; mock/sandbox/live distinction and limitations recorded",
+      "method": "automated_or_manual",
+      "triggers": [
+        "external_integration",
+        "financial_consequence"
+      ],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "TEST-05",
+      "phase": "Verification",
+      "title": "Regression checks confirm existing behavior and defect corrections",
+      "method": "automated_or_manual",
+      "triggers": [
+        "existing_system"
+      ],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "TEST-06",
+      "phase": "Verification",
+      "title": "Representative performance measurements and justified targets verified",
+      "method": "automated_or_manual",
+      "triggers": [
+        "performance_risk"
+      ],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "REV-01",
+      "phase": "Review",
+      "title": "Independent assessment with findings, corrections and current evidence; disclose independence and scope",
+      "method": "reviewer",
+      "triggers": [
+        "significant_change",
+        "high_impact",
+        "sensitive_data",
+        "accounts_permissions",
+        "financial_consequence",
+        "release_operations"
+      ],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "REV-02",
+      "phase": "Review",
+      "title": "Qualified specialist/owner assessment for critical consequences where necessary",
+      "method": "authority",
+      "triggers": [
+        "high_impact"
+      ],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "DONE-01",
+      "phase": "Completion",
+      "title": "Actual delivery state, current criteria, evidence, limitations and handover reconciled",
+      "method": "manual",
+      "triggers": [],
+      "fresh": true,
+      "targets": []
+    },
+    {
+      "id": "DONE-02",
+      "phase": "Completion",
+      "title": "Candidate build, configuration, dependencies, recovery and operational requirements checked to target",
+      "method": "manual",
+      "triggers": [],
+      "fresh": true,
+      "targets": [
+        "release_candidate",
+        "launch_ready",
+        "live"
+      ]
+    },
+    {
+      "id": "DONE-03",
+      "phase": "Completion",
+      "title": "Actual launch prerequisites, external/commercial facts and accountable confirmation verified",
+      "method": "authority",
+      "triggers": [],
+      "fresh": true,
+      "targets": [
+        "launch_ready",
+        "live"
+      ]
+    },
+    {
+      "id": "REL-01",
+      "phase": "Release",
+      "title": "Specific production release authority and actual pre-release readiness recorded",
+      "method": "authority",
+      "triggers": [],
+      "fresh": true,
+      "targets": [
+        "live"
+      ]
+    },
+    {
+      "id": "REL-02",
+      "phase": "Release",
+      "title": "Authorised actual deployment and critical live health/workflow checks verified",
+      "method": "automated_or_manual",
+      "triggers": [],
+      "fresh": true,
+      "targets": [
+        "live"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Developer education
+
+Help the owner understand significant work without interrupting routine progress. Explain what changed, why, where (real paths/components), alternatives, trade-offs and actual evidence. For significant debugging, explain symptom, investigation, root cause if verified, correction, test and how to inspect safely. Adapt complexity to demonstrated understanding; distinguish unfamiliar, familiar, understood, applied and independent based on actual evidence, not exposure or assumptions. Offer practical exercises when wanted. No fabricated explanations or mastery claims. Teaching never waives security, verification or engineering requirements. Keep learning notes optional and separate from sensitive project records.

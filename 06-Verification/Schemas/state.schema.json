@@ -1,0 +1,353 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Anti-AI-Slop project state",
+  "type": "object",
+  "required": [
+    "framework_version",
+    "objective",
+    "scope",
+    "mode",
+    "target",
+    "risk",
+    "authority",
+    "phase",
+    "flags",
+    "criteria",
+    "records",
+    "history",
+    "verified_delivery",
+    "risk_reason",
+    "decisions",
+    "issues",
+    "blockers"
+  ],
+  "properties": {
+    "framework_version": {
+      "type": "string"
+    },
+    "objective": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "collaborative",
+        "autonomous",
+        "unset"
+      ]
+    },
+    "target": {
+      "enum": [
+        "concept",
+        "functional_prototype",
+        "development_complete",
+        "release_candidate",
+        "launch_ready",
+        "live",
+        "unset"
+      ]
+    },
+    "risk": {
+      "enum": [
+        "routine",
+        "standard",
+        "consequential",
+        "critical",
+        "unset"
+      ]
+    },
+    "authority": {
+      "type": "string"
+    },
+    "phase": {
+      "enum": [
+        "Initialisation",
+        "Research",
+        "Planning",
+        "Design",
+        "Implementation",
+        "Verification",
+        "Review",
+        "Completion",
+        "Release"
+      ]
+    },
+    "flags": {
+      "type": "object",
+      "properties": {
+        "significant_change": {
+          "type": "object",
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        },
+        "visual_interface": {
+          "type": "object",
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        },
+        "persistent_data": {
+          "type": "object",
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        },
+        "sensitive_data": {
+          "type": "object",
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        },
+        "accounts_permissions": {
+          "type": "object",
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        },
+        "financial_consequence": {
+          "type": "object",
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        },
+        "external_integration": {
+          "type": "object",
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        },
+        "existing_system": {
+          "type": "object",
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        },
+        "performance_risk": {
+          "type": "object",
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        },
+        "release_operations": {
+          "type": "object",
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        },
+        "high_impact": {
+          "type": "object",
+          "required": [
+            "value",
+            "reason"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "required": [
+        "significant_change",
+        "visual_interface",
+        "persistent_data",
+        "sensitive_data",
+        "accounts_permissions",
+        "financial_consequence",
+        "external_integration",
+        "existing_system",
+        "performance_risk",
+        "release_operations",
+        "high_impact"
+      ]
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "method"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "method": {
+            "enum": [
+              "manual",
+              "automated_or_manual",
+              "reviewer",
+              "authority"
+            ]
+          },
+          "mandatory": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "records": {
+      "type": "object"
+    },
+    "history": {
+      "type": "array"
+    },
+    "verified_delivery": {
+      "enum": [
+        "unverified",
+        "concept",
+        "functional_prototype",
+        "development_complete",
+        "release_candidate",
+        "launch_ready",
+        "live"
+      ]
+    },
+    "risk_reason": {
+      "type": "string"
+    },
+    "decisions": {
+      "type": "array"
+    },
+    "issues": {
+      "type": "array"
+    },
+    "blockers": {
+      "type": "array"
+    }
+  }
+}

@@ -1,0 +1,3107 @@
+[
+  {
+    "id": "REF-01",
+    "name": "OWASP Cheat Sheet Series",
+    "category": "website",
+    "purpose": "Task-specific application security guidance",
+    "tags": [
+      "security",
+      "web",
+      "threats"
+    ],
+    "source": "https://cheatsheetseries.owasp.org/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Consult source terms before copying",
+    "limitations": "Reference only; verify current version, fit and actual results. No code imported."
+  },
+  {
+    "id": "REF-02",
+    "name": "OWASP ASVS",
+    "category": "website",
+    "purpose": "Security verification requirements for web applications",
+    "tags": [
+      "security",
+      "verification"
+    ],
+    "source": "https://owasp.org/projects/asvs/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Consult source terms before copying",
+    "limitations": "Reference only; verify current version, fit and actual results. No code imported."
+  },
+  {
+    "id": "REF-03",
+    "name": "W3C WAI WCAG resources",
+    "category": "website",
+    "purpose": "Accessibility standards and supporting guidance",
+    "tags": [
+      "accessibility",
+      "ui"
+    ],
+    "source": "https://www.w3.org/WAI/standards-guidelines/wcag/docs/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Consult source terms before copying",
+    "limitations": "Reference only; verify current version, fit and actual results. No code imported."
+  },
+  {
+    "id": "REF-04",
+    "name": "Playwright accessibility testing",
+    "category": "website",
+    "purpose": "Browser accessibility automation and limits",
+    "tags": [
+      "testing",
+      "ui",
+      "accessibility"
+    ],
+    "source": "https://playwright.dev/docs/accessibility-testing",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Consult source terms before copying",
+    "limitations": "Reference only; verify current version, fit and actual results. No code imported."
+  },
+  {
+    "id": "REF-05",
+    "name": "MDN web standards",
+    "category": "website",
+    "purpose": "Web standards concepts; verify exact page and current platform support",
+    "tags": [
+      "web",
+      "html",
+      "css"
+    ],
+    "source": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Web_standards",
+    "status": "candidate",
+    "review_date": "2026-12-12",
+    "licence": "Consult source terms before copying",
+    "limitations": "Candidate URL; confirm exact page and current content before use."
+  },
+  {
+    "id": "REF-06",
+    "name": "pytest documentation",
+    "category": "website",
+    "purpose": "Python testing reference",
+    "tags": [
+      "python",
+      "testing"
+    ],
+    "source": "https://docs.pytest.org/en/stable/",
+    "status": "candidate",
+    "review_date": "2026-12-12",
+    "licence": "Consult source terms before copying",
+    "limitations": "Reference only; verify current version, fit and actual results. No code imported."
+  },
+  {
+    "id": "REF-07",
+    "name": "Git reference",
+    "category": "website",
+    "purpose": "Version control and recovery reference",
+    "tags": [
+      "git",
+      "history"
+    ],
+    "source": "https://git-scm.com/docs",
+    "status": "candidate",
+    "review_date": "2026-12-12",
+    "licence": "Consult source terms before copying",
+    "limitations": "Reference only; verify current version, fit and actual results. No code imported."
+  },
+  {
+    "id": "REF-08",
+    "name": "pre-commit",
+    "category": "website",
+    "purpose": "Optional local hook framework",
+    "tags": [
+      "git",
+      "automation"
+    ],
+    "source": "https://pre-commit.com/",
+    "status": "candidate",
+    "review_date": "2026-12-12",
+    "licence": "Consult source terms before copying",
+    "limitations": "Reference only; verify current version, fit and actual results. No code imported."
+  },
+  {
+    "id": "REF-09",
+    "name": "MDN accessibility guides",
+    "category": "website",
+    "purpose": "Web accessibility implementation guidance",
+    "tags": [
+      "accessibility",
+      "web"
+    ],
+    "source": "https://developer.mozilla.org/en-US/docs/Web/Accessibility",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Consult source terms before copying",
+    "limitations": "Reference only; verify current version, fit and actual results. No code imported."
+  },
+  {
+    "id": "SKILL-01",
+    "name": "Root-cause debugging",
+    "category": "skill",
+    "purpose": "Root-cause debugging",
+    "tags": [
+      "bug",
+      "regression",
+      "testing"
+    ],
+    "path": "Skills/Debugging/debugging.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled; external sources retain their terms",
+    "limitations": "Not yet validated in controlled trials."
+  },
+  {
+    "id": "SKILL-02",
+    "name": "Acceptance test design",
+    "category": "skill",
+    "purpose": "Acceptance test design",
+    "tags": [
+      "testing",
+      "requirements"
+    ],
+    "path": "Skills/Testing/acceptance-tests.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled; external sources retain their terms",
+    "limitations": "Not yet validated in controlled trials."
+  },
+  {
+    "id": "SKILL-03",
+    "name": "Reference-led creative exploration",
+    "category": "skill",
+    "purpose": "Reference-led creative exploration",
+    "tags": [
+      "ui",
+      "design",
+      "research"
+    ],
+    "path": "Skills/Design/creative-research.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled; external sources retain their terms",
+    "limitations": "Not yet validated in controlled trials."
+  },
+  {
+    "id": "SKILL-04",
+    "name": "Responsive and accessible interaction check",
+    "category": "skill",
+    "purpose": "Responsive and accessible interaction check",
+    "tags": [
+      "ui",
+      "accessibility",
+      "testing"
+    ],
+    "path": "Skills/Design/accessible-ui-testing.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled; external sources retain their terms",
+    "limitations": "Not yet validated in controlled trials."
+  },
+  {
+    "id": "SKILL-05",
+    "name": "Threat assessment",
+    "category": "skill",
+    "purpose": "Threat assessment",
+    "tags": [
+      "security",
+      "privacy",
+      "architecture"
+    ],
+    "path": "Skills/Security/threat-model.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled; external sources retain their terms",
+    "limitations": "Not yet validated in controlled trials."
+  },
+  {
+    "id": "SKILL-06",
+    "name": "Safe reuse and resource evaluation",
+    "category": "skill",
+    "purpose": "Safe reuse and resource evaluation",
+    "tags": [
+      "research",
+      "reuse",
+      "licence"
+    ],
+    "path": "Skills/Engineering/safe-reuse.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled; external sources retain their terms",
+    "limitations": "Not yet validated in controlled trials."
+  },
+  {
+    "id": "SKILL-07",
+    "name": "Interrupted-session recovery",
+    "category": "skill",
+    "purpose": "Interrupted-session recovery",
+    "tags": [
+      "continuity",
+      "git",
+      "verification"
+    ],
+    "path": "Skills/Engineering/session-recovery.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled; external sources retain their terms",
+    "limitations": "Not yet validated in controlled trials."
+  },
+  {
+    "id": "SKILL-08",
+    "name": "Independent review",
+    "category": "skill",
+    "purpose": "Independent review",
+    "tags": [
+      "review",
+      "verification"
+    ],
+    "path": "Skills/Engineering/independent-review.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled; external sources retain their terms",
+    "limitations": "Not yet validated in controlled trials."
+  },
+  {
+    "id": "TPL-01",
+    "name": "Creative Brief",
+    "category": "template",
+    "purpose": "Proportionate project record",
+    "tags": [
+      "documentation",
+      "evidence"
+    ],
+    "path": "Templates/Creative-brief.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "limitations": "Illustrative; use only when relevant."
+  },
+  {
+    "id": "TPL-02",
+    "name": "Decision",
+    "category": "template",
+    "purpose": "Proportionate project record",
+    "tags": [
+      "documentation",
+      "evidence"
+    ],
+    "path": "Templates/Decision.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "limitations": "Illustrative; use only when relevant."
+  },
+  {
+    "id": "TPL-03",
+    "name": "Issue And Test",
+    "category": "template",
+    "purpose": "Proportionate project record",
+    "tags": [
+      "documentation",
+      "evidence"
+    ],
+    "path": "Templates/Issue-and-test.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "limitations": "Illustrative; use only when relevant."
+  },
+  {
+    "id": "TPL-04",
+    "name": "Project Record",
+    "category": "template",
+    "purpose": "Proportionate project record",
+    "tags": [
+      "documentation",
+      "evidence"
+    ],
+    "path": "Templates/Project-record.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "limitations": "Illustrative; use only when relevant."
+  },
+  {
+    "id": "TPL-05",
+    "name": "Review And Handover",
+    "category": "template",
+    "purpose": "Proportionate project record",
+    "tags": [
+      "documentation",
+      "evidence"
+    ],
+    "path": "Templates/Review-and-handover.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "limitations": "Illustrative; use only when relevant."
+  },
+  {
+    "id": "SKILL-09",
+    "name": "Protect test integrity",
+    "category": "skill",
+    "purpose": "Capture existing behaviour and an independently stated expected result.",
+    "tags": [
+      "tests",
+      "regression",
+      "oracle",
+      "assertions",
+      "TDD"
+    ],
+    "path": "Skills/Engineering/test-integrity.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; test in context."
+  },
+  {
+    "id": "SKILL-10",
+    "name": "Existing-code investigation",
+    "category": "skill",
+    "purpose": "Inspect Git status, local conventions, architecture boundaries, callers and existing tests before changing code.",
+    "tags": [
+      "refactor",
+      "brownfield",
+      "architecture",
+      "repository",
+      "changes"
+    ],
+    "path": "Skills/Engineering/existing-code.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; test in context."
+  },
+  {
+    "id": "SKILL-11",
+    "name": "Dependency and resource provenance",
+    "category": "skill",
+    "purpose": "Prefer existing appropriate dependencies.",
+    "tags": [
+      "dependency",
+      "npm",
+      "pip",
+      "licence",
+      "license",
+      "supply",
+      "chain",
+      "security"
+    ],
+    "path": "Skills/Security/supply-chain.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; test in context."
+  },
+  {
+    "id": "SKILL-12",
+    "name": "Measure before optimising",
+    "category": "skill",
+    "purpose": "Choose a metric tied to a real user or operational need.",
+    "tags": [
+      "performance",
+      "latency",
+      "memory",
+      "speed",
+      "profiling",
+      "budget"
+    ],
+    "path": "Skills/Performance/measure-first.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; test in context."
+  },
+  {
+    "id": "SKILL-13",
+    "name": "Adapt a frontend component",
+    "category": "skill",
+    "purpose": "Identify interaction semantics and the design direction first.",
+    "tags": [
+      "button",
+      "navigation",
+      "card",
+      "component",
+      "form",
+      "UI",
+      "CSS",
+      "React"
+    ],
+    "path": "Skills/Design/component-adaptation.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; test in context."
+  },
+  {
+    "id": "SKILL-14",
+    "name": "Integration contract testing",
+    "category": "skill",
+    "purpose": "Identify the real boundary, authentication, schema, timeout, retries and failure behaviour.",
+    "tags": [
+      "api",
+      "integration",
+      "external",
+      "service",
+      "mocks",
+      "contracts",
+      "failure"
+    ],
+    "path": "Skills/Engineering/integration-contract.md",
+    "status": "draft",
+    "source": "Framework-authored",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; test in context."
+  },
+  {
+    "id": "REF-10",
+    "name": "Hallmark",
+    "category": "external-project",
+    "purpose": "UI direction, themes and browser audits",
+    "tags": [
+      "design",
+      "UI",
+      "visual",
+      "audit",
+      "theme"
+    ],
+    "source": "https://github.com/Nutlope/hallmark",
+    "status": "repository-reviewed",
+    "review_date": "2026-12-12",
+    "licence": "Check exact upstream terms",
+    "limitations": "Repository reports MIT; check asset licences individually. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-11",
+    "name": "Anti-Slop",
+    "category": "external-project",
+    "purpose": "Modular UI, copy and code filters",
+    "tags": [
+      "design",
+      "UI",
+      "copywriting",
+      "code",
+      "filter"
+    ],
+    "source": "https://github.com/miqdadbadjuber/anti-slop",
+    "status": "repository-reviewed",
+    "review_date": "2026-12-12",
+    "licence": "Check exact upstream terms",
+    "limitations": "Repository reports MIT; inspect specific skills. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-12",
+    "name": "SpecShip",
+    "category": "external-project",
+    "purpose": "Stage gates, independent validation and recovery",
+    "tags": [
+      "engineering",
+      "workflow",
+      "gates",
+      "verification"
+    ],
+    "source": "https://github.com/aws-samples/sample-specship",
+    "status": "repository-reviewed",
+    "review_date": "2026-12-12",
+    "licence": "Check exact upstream terms",
+    "limitations": "Repository reports MIT; host-specific implementation. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-13",
+    "name": "Anti-Slop Engineering",
+    "category": "external-project",
+    "purpose": "Test integrity, root cause and diff guards",
+    "tags": [
+      "engineering",
+      "debugging",
+      "testing",
+      "regression",
+      "security"
+    ],
+    "source": "https://github.com/imMamdouhaboammar/anti-slop-engineering",
+    "status": "repository-reviewed",
+    "review_date": "2026-12-12",
+    "licence": "Check exact upstream terms",
+    "limitations": "Repository reports MIT; inspect dependencies and scripts. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-14",
+    "name": "AntiSlopUI",
+    "category": "external-project",
+    "purpose": "Layout, typography and component patterns",
+    "tags": [
+      "UI",
+      "design",
+      "patterns",
+      "layout",
+      "typography"
+    ],
+    "source": "https://github.com/Vanszs/AntiSlopUI",
+    "status": "repository-reviewed",
+    "review_date": "2026-12-12",
+    "licence": "Check exact upstream terms",
+    "limitations": "Repository reports MIT; third-party assets require separate checks. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-15",
+    "name": "AgriciDaniel anti-slop",
+    "category": "external-project",
+    "purpose": "Substance defects and evidence-based checks",
+    "tags": [
+      "review",
+      "evidence",
+      "lint",
+      "code",
+      "writing"
+    ],
+    "source": "https://github.com/AgriciDaniel/anti-slop",
+    "status": "repository-reviewed",
+    "review_date": "2026-12-12",
+    "licence": "Check exact upstream terms",
+    "limitations": "Code Apache-2.0; content CC BY-SA 4.0 per README. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-16",
+    "name": "Anti-Slop Design",
+    "category": "external-project",
+    "purpose": "Creative direction and design critique",
+    "tags": [
+      "UI",
+      "design",
+      "originality"
+    ],
+    "source": "https://github.com/Ferousco-dev/anti-slop-design",
+    "status": "repository-reviewed",
+    "review_date": "2026-12-12",
+    "licence": "Check exact upstream terms",
+    "limitations": "Repository reports MIT; check individual files. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-17",
+    "name": "Uiverse",
+    "category": "website",
+    "purpose": "Small UI elements: buttons, loaders, toggles",
+    "tags": [
+      "button",
+      "CSS",
+      "loader",
+      "toggle",
+      "component",
+      "UI"
+    ],
+    "source": "https://uiverse.io/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Verify the exact element and author licence. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-18",
+    "name": "21st.dev",
+    "category": "website",
+    "purpose": "Community frontend components and sections",
+    "tags": [
+      "component",
+      "React",
+      "hero",
+      "UI",
+      "navigation"
+    ],
+    "source": "https://21st.dev/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Per-item terms; use official access; no bulk extraction. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-19",
+    "name": "React Bits",
+    "category": "website",
+    "purpose": "Animated components, backgrounds and text effects",
+    "tags": [
+      "React",
+      "animation",
+      "motion",
+      "background",
+      "UI"
+    ],
+    "source": "https://reactbits.dev/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check exact upstream terms",
+    "limitations": "MIT + Commons Clause per official introduction; do not redistribute components without confirmed rights. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-20",
+    "name": "Magic UI",
+    "category": "website",
+    "purpose": "Animated frontend components and sections",
+    "tags": [
+      "React",
+      "animation",
+      "component",
+      "UI"
+    ],
+    "source": "https://magicui.design/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Check free versus paid components and individual terms. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-21",
+    "name": "Aceternity UI",
+    "category": "website",
+    "purpose": "Creative frontend effects and sections",
+    "tags": [
+      "React",
+      "animation",
+      "hero",
+      "background",
+      "UI"
+    ],
+    "source": "https://ui.aceternity.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Check exact component and paid-tier terms. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-22",
+    "name": "shadcn/ui",
+    "category": "website",
+    "purpose": "Adaptable functional component implementations",
+    "tags": [
+      "React",
+      "button",
+      "form",
+      "navigation",
+      "dialog",
+      "UI"
+    ],
+    "source": "https://ui.shadcn.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Check registry item licence and dependencies. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-23",
+    "name": "Radix UI",
+    "category": "website",
+    "purpose": "Interactive UI primitives",
+    "tags": [
+      "React",
+      "accessibility",
+      "modal",
+      "menu",
+      "dialog",
+      "UI"
+    ],
+    "source": "https://www.radix-ui.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Confirm version and component terms. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-24",
+    "name": "Motion",
+    "category": "website",
+    "purpose": "Animation APIs and techniques",
+    "tags": [
+      "animation",
+      "motion",
+      "interaction",
+      "React",
+      "JavaScript"
+    ],
+    "source": "https://motion.dev/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Check package and premium terms. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-25",
+    "name": "Every Layout",
+    "category": "website",
+    "purpose": "Responsive layout principles",
+    "tags": [
+      "CSS",
+      "responsive",
+      "layout",
+      "composition"
+    ],
+    "source": "https://every-layout.dev/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Reference only; check access and reproduction terms. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-26",
+    "name": "Awwwards",
+    "category": "website",
+    "purpose": "Creative website inspiration",
+    "tags": [
+      "design",
+      "inspiration",
+      "visual",
+      "website"
+    ],
+    "source": "https://www.awwwards.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Reference only; no copying of site assets. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-27",
+    "name": "Land-book",
+    "category": "website",
+    "purpose": "Landing-page visual references",
+    "tags": [
+      "design",
+      "inspiration",
+      "landing",
+      "page"
+    ],
+    "source": "https://land-book.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Reference only; access may require account. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-28",
+    "name": "Mobbin",
+    "category": "website",
+    "purpose": "Product screens and user flows",
+    "tags": [
+      "UI",
+      "UX",
+      "app",
+      "mobile",
+      "inspiration"
+    ],
+    "source": "https://mobbin.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Reference only; access and reproduction restrictions. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-29",
+    "name": "Siteinspire",
+    "category": "website",
+    "purpose": "Curated website references",
+    "tags": [
+      "design",
+      "inspiration",
+      "website"
+    ],
+    "source": "https://www.siteinspire.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Reference only. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-30",
+    "name": "Lapa Ninja",
+    "category": "website",
+    "purpose": "Landing-page references",
+    "tags": [
+      "design",
+      "inspiration",
+      "landing",
+      "page"
+    ],
+    "source": "https://www.lapa.ninja/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Reference only. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-31",
+    "name": "Godly",
+    "category": "website",
+    "purpose": "Contemporary website inspiration",
+    "tags": [
+      "design",
+      "inspiration",
+      "website"
+    ],
+    "source": "https://godly.website/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Reference only. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-32",
+    "name": "Behance",
+    "category": "website",
+    "purpose": "Brand identity and creative work",
+    "tags": [
+      "branding",
+      "logo",
+      "design",
+      "inspiration"
+    ],
+    "source": "https://www.behance.net/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Reference only; artist rights apply. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-33",
+    "name": "Typewolf",
+    "category": "website",
+    "purpose": "Typography references",
+    "tags": [
+      "typography",
+      "font",
+      "design"
+    ],
+    "source": "https://www.typewolf.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Reference only; font licences separate. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-34",
+    "name": "Hallmark themes",
+    "category": "website",
+    "purpose": "Visual directions and themes",
+    "tags": [
+      "design",
+      "theme",
+      "inspiration"
+    ],
+    "source": "https://www.usehallmark.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Reference only; inspect theme and asset terms. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-35",
+    "name": "Lucide",
+    "category": "website",
+    "purpose": "Interface icon family",
+    "tags": [
+      "icon",
+      "SVG",
+      "asset",
+      "UI"
+    ],
+    "source": "https://lucide.dev/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Check icon licence and attribution. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-36",
+    "name": "Iconify",
+    "category": "website",
+    "purpose": "Search across icon sets",
+    "tags": [
+      "icon",
+      "SVG",
+      "asset",
+      "UI"
+    ],
+    "source": "https://iconify.design/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Each icon set has separate terms. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-37",
+    "name": "Simple Icons",
+    "category": "website",
+    "purpose": "Existing brand marks",
+    "tags": [
+      "brand",
+      "logo",
+      "icon",
+      "SVG"
+    ],
+    "source": "https://simpleicons.org/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Trademark rights separate; no implied endorsement. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-38",
+    "name": "Phosphor Icons",
+    "category": "website",
+    "purpose": "Icon family with multiple weights",
+    "tags": [
+      "icon",
+      "SVG",
+      "UI"
+    ],
+    "source": "https://phosphoricons.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Check licence and implementation. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-39",
+    "name": "Google Fonts",
+    "category": "website",
+    "purpose": "Font families and previews",
+    "tags": [
+      "font",
+      "typography",
+      "asset"
+    ],
+    "source": "https://fonts.google.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Check individual font licences; consider local hosting. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-40",
+    "name": "Unsplash",
+    "category": "website",
+    "purpose": "Photography references and assets",
+    "tags": [
+      "photo",
+      "image",
+      "background",
+      "texture",
+      "asset"
+    ],
+    "source": "https://unsplash.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Check image licence, people and brand rights; API terms differ. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-41",
+    "name": "Pexels",
+    "category": "website",
+    "purpose": "Photo and video assets",
+    "tags": [
+      "photo",
+      "image",
+      "video",
+      "asset"
+    ],
+    "source": "https://www.pexels.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Check usage restrictions and depiction rights. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-42",
+    "name": "unDraw",
+    "category": "website",
+    "purpose": "Illustration resources",
+    "tags": [
+      "illustration",
+      "SVG",
+      "asset"
+    ],
+    "source": "https://undraw.co/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Check licence; no competing redistribution library. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-43",
+    "name": "Coolors",
+    "category": "website",
+    "purpose": "Palette exploration",
+    "tags": [
+      "colour",
+      "color",
+      "palette",
+      "design"
+    ],
+    "source": "https://coolors.co/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Use as inspiration; verify contrast independently. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-44",
+    "name": "SVG Repo",
+    "category": "website",
+    "purpose": "SVG graphics and icons",
+    "tags": [
+      "icon",
+      "SVG",
+      "illustration",
+      "asset"
+    ],
+    "source": "https://www.svgrepo.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Check exact upstream terms",
+    "limitations": "Check each asset licence and sanitise SVG. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-45",
+    "name": "Agent Skills standard",
+    "category": "website",
+    "purpose": "Portable skill structure and progressive disclosure",
+    "tags": [
+      "skill",
+      "installation",
+      "app",
+      "progressive",
+      "disclosure"
+    ],
+    "source": "https://agentskills.io/specification",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check exact upstream terms",
+    "limitations": "Reference only. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-46",
+    "name": "OpenAI skill help",
+    "category": "website",
+    "purpose": "Eligible ChatGPT workspace skill installation",
+    "tags": [
+      "skill",
+      "app",
+      "installation"
+    ],
+    "source": "https://help.openai.com/en/articles/20001066-skills-in-chatgpt",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check exact upstream terms",
+    "limitations": "Availability varies; verify current plan and permissions. No imported code or automatic execution."
+  },
+  {
+    "id": "REF-47",
+    "name": "Claude custom skills help",
+    "category": "website",
+    "purpose": "App skill ZIP format and testing",
+    "tags": [
+      "skill",
+      "app",
+      "installation"
+    ],
+    "source": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check exact upstream terms",
+    "limitations": "Availability varies; verify current app settings. No imported code or automatic execution."
+  },
+  {
+    "id": "DES-AP-01",
+    "name": "UI anti-pattern catalogue",
+    "category": "skill",
+    "purpose": "Diagnose generic or misleading UI patterns without imposing a fixed style",
+    "tags": [
+      "design",
+      "ui",
+      "slop",
+      "audit",
+      "hero",
+      "cards",
+      "gradients",
+      "copy",
+      "originality"
+    ],
+    "path": "Anti-Pattern-Catalogue/UI-Anti-Patterns.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-01",
+    "name": "Rendered reference research",
+    "category": "skill",
+    "purpose": "Identify the user task and 2–3 relevant actual products",
+    "tags": [
+      "design",
+      "reference",
+      "research",
+      "visual",
+      "screenshots"
+    ],
+    "path": "Skills/Design/visual-reference-research.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-02",
+    "name": "Subject-led design",
+    "category": "skill",
+    "purpose": "List actual content, audience questions, physical or functional characteristics, existing identity and constraints",
+    "tags": [
+      "creative",
+      "subject",
+      "branding",
+      "originality"
+    ],
+    "path": "Skills/Design/subject-inventory.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-03",
+    "name": "Semantic design tokens",
+    "category": "skill",
+    "purpose": "Inspect current token definitions and component usage",
+    "tags": [
+      "tokens",
+      "colors",
+      "typography",
+      "theme",
+      "spacing"
+    ],
+    "path": "Skills/Design/design-token-system.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-04",
+    "name": "Specific UI and website copy",
+    "category": "skill",
+    "purpose": "Write for user decisions: what is offered, what happens next, what is needed",
+    "tags": [
+      "copywriting",
+      "labels",
+      "content",
+      "CTA",
+      "slop"
+    ],
+    "path": "Skills/Design/ui-copy.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-05",
+    "name": "Responsive composition",
+    "category": "skill",
+    "purpose": "Start with logical reading order and flexible widths",
+    "tags": [
+      "responsive",
+      "mobile",
+      "CSS",
+      "grid",
+      "layout",
+      "container"
+    ],
+    "path": "Skills/Design/responsive-composition.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-06",
+    "name": "Interaction motion review",
+    "category": "skill",
+    "purpose": "Identify what state change the animation communicates",
+    "tags": [
+      "animation",
+      "reduced",
+      "motion",
+      "hover",
+      "transitions"
+    ],
+    "path": "Skills/Design/motion-review.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-07",
+    "name": "Image font and logo provenance",
+    "category": "skill",
+    "purpose": "Identify asset source and exact terms",
+    "tags": [
+      "image",
+      "assets",
+      "icons",
+      "logo",
+      "fonts",
+      "licence",
+      "trademark"
+    ],
+    "path": "Skills/Design/asset-provenance.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-08",
+    "name": "Complete form states",
+    "category": "skill",
+    "purpose": "Map input requirements, server constraints, initial, invalid, pending, success and failure states",
+    "tags": [
+      "forms",
+      "validation",
+      "errors",
+      "loading",
+      "success",
+      "accessibility"
+    ],
+    "path": "Skills/Design/form-states.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-09",
+    "name": "Navigation and wayfinding",
+    "category": "skill",
+    "purpose": "Map top tasks and destinations",
+    "tags": [
+      "navigation",
+      "links",
+      "breadcrumbs",
+      "mobile",
+      "keyboard"
+    ],
+    "path": "Skills/Design/navigation-journey.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-10",
+    "name": "Independent visual critique",
+    "category": "skill",
+    "purpose": "Give a fresh reviewer the brief, actual screenshots, important states and target audience before the builder rationale",
+    "tags": [
+      "visual",
+      "audit",
+      "critique",
+      "design",
+      "originality"
+    ],
+    "path": "Skills/Design/design-review.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-11",
+    "name": "Scoped change and diff review",
+    "category": "skill",
+    "purpose": "Identify intended files and preserved behavior",
+    "tags": [
+      "git",
+      "diff",
+      "scope",
+      "regression",
+      "refactor"
+    ],
+    "path": "Skills/Engineering/diff-review.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-12",
+    "name": "Authoritative data ownership",
+    "category": "skill",
+    "purpose": "Map each critical value to an authoritative source and consumers",
+    "tags": [
+      "data",
+      "single",
+      "source",
+      "catalogue",
+      "config",
+      "prices"
+    ],
+    "path": "Skills/Engineering/data-ownership.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-13",
+    "name": "Dependency selection",
+    "category": "skill",
+    "purpose": "State the need and compare built-in or existing solutions with external options",
+    "tags": [
+      "dependencies",
+      "packages",
+      "alternatives",
+      "security",
+      "license"
+    ],
+    "path": "Skills/Engineering/dependency-evaluation.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-14",
+    "name": "Minimal reproduction and isolation",
+    "category": "skill",
+    "purpose": "Record observed versus expected behaviour and environment",
+    "tags": [
+      "debugging",
+      "reproduce",
+      "root",
+      "cause",
+      "bisect"
+    ],
+    "path": "Skills/Debugging/minimal-reproduction.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-15",
+    "name": "Authentication and permissions review",
+    "category": "skill",
+    "purpose": "Map identities, roles, resources and trust boundaries",
+    "tags": [
+      "security",
+      "auth",
+      "authorization",
+      "permissions",
+      "sessions"
+    ],
+    "path": "Skills/Security/auth-boundaries.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-16",
+    "name": "Data minimisation and retention",
+    "category": "skill",
+    "purpose": "Inventory personal data, purpose, access, storage, retention and deletion",
+    "tags": [
+      "privacy",
+      "personal",
+      "data",
+      "retention",
+      "logging"
+    ],
+    "path": "Skills/Security/privacy-minimisation.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-17",
+    "name": "Browser journey regression",
+    "category": "skill",
+    "purpose": "Select critical journeys and failures",
+    "tags": [
+      "browser",
+      "testing",
+      "end",
+      "to",
+      "end",
+      "playwright",
+      "regression"
+    ],
+    "path": "Skills/Testing/browser-regression.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-18",
+    "name": "Manual accessibility pass",
+    "category": "skill",
+    "purpose": "Navigate each critical journey with keyboard and inspect visible focus, names, reading order, error recovery and motion settings",
+    "tags": [
+      "accessibility",
+      "keyboard",
+      "focus",
+      "screen",
+      "reader",
+      "contrast"
+    ],
+    "path": "Skills/Testing/accessibility-manual.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-19",
+    "name": "Frontend performance investigation",
+    "category": "skill",
+    "purpose": "Establish target devices and network constraints",
+    "tags": [
+      "performance",
+      "web",
+      "assets",
+      "loading",
+      "rendering",
+      "LCP",
+      "CLS"
+    ],
+    "path": "Skills/Performance/frontend-performance.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK-D3-20",
+    "name": "Release readiness and external blockers",
+    "category": "skill",
+    "purpose": "List prerequisites: configuration, real service verification, authority, operational owner, recovery, required content and real business facts",
+    "tags": [
+      "release",
+      "deployment",
+      "production",
+      "credentials",
+      "operations"
+    ],
+    "path": "Skills/Engineering/release-check.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "REF-48",
+    "name": "WAI ARIA pattern index",
+    "category": "website",
+    "purpose": "Accessible interactive patterns and semantic guidance",
+    "tags": [
+      "accessibility",
+      "disclosure",
+      "tabs",
+      "dialog",
+      "keyboard"
+    ],
+    "source": "https://www.w3.org/WAI/ARIA/apg/patterns/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check source terms before reuse",
+    "limitations": "Reference only; retrieved public documentation/search result, not an independent implementation audit. No copied code."
+  },
+  {
+    "id": "REF-49",
+    "name": "WAI disclosure pattern",
+    "category": "website",
+    "purpose": "Expand and collapse interaction semantics",
+    "tags": [
+      "disclosure",
+      "navigation",
+      "FAQ",
+      "accessibility"
+    ],
+    "source": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check source terms before reuse",
+    "limitations": "Reference only; retrieved public documentation/search result, not an independent implementation audit. No copied code."
+  },
+  {
+    "id": "REF-50",
+    "name": "GOV.UK validation pattern",
+    "category": "website",
+    "purpose": "Error recovery for forms",
+    "tags": [
+      "form",
+      "error",
+      "validation",
+      "recovery"
+    ],
+    "source": "https://design-system.service.gov.uk/patterns/validation/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check source terms before reuse",
+    "limitations": "Reference only; retrieved public documentation/search result, not an independent implementation audit. No copied code."
+  },
+  {
+    "id": "REF-51",
+    "name": "GOV.UK error summary",
+    "category": "website",
+    "purpose": "Reference for communicating validation errors",
+    "tags": [
+      "form",
+      "error",
+      "summary",
+      "accessibility"
+    ],
+    "source": "https://design-system.service.gov.uk/components/error-summary/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check source terms before reuse",
+    "limitations": "Reference only; retrieved public documentation/search result, not an independent implementation audit. No copied code."
+  },
+  {
+    "id": "REF-52",
+    "name": "MDN container queries",
+    "category": "website",
+    "purpose": "Component-responsive layout guidance",
+    "tags": [
+      "CSS",
+      "responsive",
+      "grid",
+      "container",
+      "layout"
+    ],
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check source terms before reuse",
+    "limitations": "Reference only; retrieved public documentation/search result, not an independent implementation audit. No copied code."
+  },
+  {
+    "id": "REF-53",
+    "name": "MDN reduced motion",
+    "category": "website",
+    "purpose": "Respect user motion preferences",
+    "tags": [
+      "CSS",
+      "animation",
+      "motion",
+      "accessibility"
+    ],
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/%40media/prefers-reduced-motion",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check source terms before reuse",
+    "limitations": "Reference only; retrieved public documentation/search result, not an independent implementation audit. No copied code."
+  },
+  {
+    "id": "REF-54",
+    "name": "MDN clamp",
+    "category": "website",
+    "purpose": "Responsive bounded CSS values",
+    "tags": [
+      "CSS",
+      "typography",
+      "fluid",
+      "size"
+    ],
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/clamp",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check source terms before reuse",
+    "limitations": "Reference only; retrieved public documentation/search result, not an independent implementation audit. No copied code."
+  },
+  {
+    "id": "REF-55",
+    "name": "NN/G usability heuristics",
+    "category": "website",
+    "purpose": "Usability critique reference",
+    "tags": [
+      "UX",
+      "usability",
+      "review",
+      "heuristics"
+    ],
+    "source": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check source terms before reuse",
+    "limitations": "Reference only; retrieved public documentation/search result, not an independent implementation audit. No copied code."
+  },
+  {
+    "id": "REF-56",
+    "name": "NN/G visual hierarchy",
+    "category": "website",
+    "purpose": "Visual hierarchy assessment reference",
+    "tags": [
+      "design",
+      "typography",
+      "composition",
+      "hierarchy"
+    ],
+    "source": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Check source terms before reuse",
+    "limitations": "Reference only; retrieved public documentation/search result, not an independent implementation audit. No copied code."
+  },
+  {
+    "id": "TPL-D3-01",
+    "name": "Visual review record",
+    "category": "template",
+    "purpose": "Reusable concise record",
+    "tags": [
+      "design",
+      "audit",
+      "visual",
+      "review",
+      "screenshot"
+    ],
+    "path": "Templates/Visual-review-record.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "TPL-D3-02",
+    "name": "Asset provenance record",
+    "category": "template",
+    "purpose": "Reusable concise record",
+    "tags": [
+      "image",
+      "assets",
+      "licence",
+      "logo",
+      "fonts"
+    ],
+    "path": "Templates/Asset-provenance-record.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "TPL-D3-03",
+    "name": "Component evaluation",
+    "category": "template",
+    "purpose": "Reusable concise record",
+    "tags": [
+      "component",
+      "reuse",
+      "frontend",
+      "testing"
+    ],
+    "path": "Templates/Component-evaluation.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "TPL-D3-04",
+    "name": "Subject inventory",
+    "category": "template",
+    "purpose": "Reusable concise record",
+    "tags": [
+      "creative",
+      "direction",
+      "subject",
+      "brand"
+    ],
+    "path": "Templates/Subject-inventory.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Guidance; apply contextually and verify outcomes."
+  },
+  {
+    "id": "SK4-01",
+    "name": "First impression and content triage",
+    "category": "skill",
+    "purpose": "Identify what a newcomer must understand before acting.",
+    "tags": [
+      "homepage",
+      "landing",
+      "hero",
+      "copy",
+      "brevity",
+      "purpose"
+    ],
+    "path": "Skills/Design/first-impression.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-02",
+    "name": "Content inventory and progressive disclosure",
+    "category": "skill",
+    "purpose": "List required facts by user decision.",
+    "tags": [
+      "text",
+      "overload",
+      "information",
+      "architecture",
+      "copy",
+      "FAQ"
+    ],
+    "path": "Skills/Design/content-inventory.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-03",
+    "name": "Brand identity and wordmark exploration",
+    "category": "skill",
+    "purpose": "Inspect existing identity and available assets.",
+    "tags": [
+      "logo",
+      "branding",
+      "identity",
+      "wordmark",
+      "favicon"
+    ],
+    "path": "Skills/Design/brand-identity.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-04",
+    "name": "Button and action craft",
+    "category": "skill",
+    "purpose": "Distinguish navigation from actions.",
+    "tags": [
+      "button",
+      "CTA",
+      "centered",
+      "text",
+      "icon",
+      "states",
+      "controls"
+    ],
+    "path": "Skills/Design/button-craft.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-05",
+    "name": "Practical typographic hierarchy",
+    "category": "skill",
+    "purpose": "Choose type roles from real content, set a small responsive scale and readable measure.",
+    "tags": [
+      "font",
+      "text",
+      "typography",
+      "hierarchy",
+      "legibility",
+      "typeface"
+    ],
+    "path": "Skills/Design/type-hierarchy.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-06",
+    "name": "Semantic colour consistency",
+    "category": "skill",
+    "purpose": "Inspect existing semantic roles; define missing roles with purpose.",
+    "tags": [
+      "color",
+      "colour",
+      "palette",
+      "tokens",
+      "brand",
+      "consistency"
+    ],
+    "path": "Skills/Design/palette-coherence.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-07",
+    "name": "Connected page and section flow",
+    "category": "skill",
+    "purpose": "Write entry-to-outcome sequence and assign each section one new question or action.",
+    "tags": [
+      "website",
+      "structure",
+      "flow",
+      "sections",
+      "journey",
+      "information",
+      "architecture"
+    ],
+    "path": "Skills/Design/journey-composition.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-08",
+    "name": "Motion playback and interruption",
+    "category": "skill",
+    "purpose": "Define expected start, end and user purpose.",
+    "tags": [
+      "animation",
+      "effects",
+      "broken",
+      "motion",
+      "hover",
+      "transition",
+      "normal",
+      "reduced"
+    ],
+    "path": "Skills/Design/motion-playback.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-09",
+    "name": "Distinct composition alternatives",
+    "category": "skill",
+    "purpose": "Develop two different arrangements around real tasks; vary anatomy, information order or signature interaction rather than just colours.",
+    "tags": [
+      "generic",
+      "predictable",
+      "design",
+      "originality",
+      "hero",
+      "alternatives"
+    ],
+    "path": "Skills/Design/layout-divergence.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-10",
+    "name": "Icon and visual symbol selection",
+    "category": "skill",
+    "purpose": "Choose a coherent icon family or draw only necessary symbols.",
+    "tags": [
+      "icon",
+      "logos",
+      "SVG",
+      "glyph",
+      "accessibility",
+      "size",
+      "stroke"
+    ],
+    "path": "Skills/Design/icon-consistency.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-11",
+    "name": "Visual density and whitespace",
+    "category": "skill",
+    "purpose": "Group by meaning and proximity.",
+    "tags": [
+      "clutter",
+      "spacing",
+      "text",
+      "density",
+      "layout",
+      "readability"
+    ],
+    "path": "Skills/Design/visual-density.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-12",
+    "name": "Header, navigation and logo sizing",
+    "category": "skill",
+    "purpose": "Place identity and essential destinations first.",
+    "tags": [
+      "header",
+      "navbar",
+      "navigation",
+      "brand",
+      "responsive",
+      "logo"
+    ],
+    "path": "Skills/Design/responsive-header.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-13",
+    "name": "Helpful form copy and feedback",
+    "category": "skill",
+    "purpose": "Use visible names, concise hints only where needed and specific recoverable errors.",
+    "tags": [
+      "forms",
+      "labels",
+      "hints",
+      "errors",
+      "confirmation",
+      "copy"
+    ],
+    "path": "Skills/Design/form-microcopy.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-14",
+    "name": "Requirements-to-test traceability",
+    "category": "skill",
+    "purpose": "Write measurable observable outcomes and method before implementation.",
+    "tags": [
+      "acceptance",
+      "criteria",
+      "contract",
+      "evidence",
+      "requirement",
+      "testing"
+    ],
+    "path": "Skills/Engineering/requirements-trace.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-15",
+    "name": "Parallel changes and workspace isolation",
+    "category": "skill",
+    "purpose": "Inspect worktree and assign distinct responsibilities and file ownership.",
+    "tags": [
+      "git",
+      "multi",
+      "agent",
+      "ownership",
+      "branch",
+      "worktree",
+      "merge"
+    ],
+    "path": "Skills/Engineering/workspace-isolation.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-16",
+    "name": "API failure and recovery contract",
+    "category": "skill",
+    "purpose": "Define requests, responses, validation, timeouts, error semantics and retry policy.",
+    "tags": [
+      "API",
+      "HTTP",
+      "integration",
+      "timeout",
+      "retries",
+      "errors",
+      "idempotency"
+    ],
+    "path": "Skills/Engineering/api-failure-contract.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-17",
+    "name": "Independent expected outcomes",
+    "category": "skill",
+    "purpose": "Derive expected outcomes from requirements, not implementation output.",
+    "tags": [
+      "test",
+      "oracle",
+      "mutation",
+      "regression",
+      "coverage",
+      "assertion"
+    ],
+    "path": "Skills/Testing/test-oracle.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-18",
+    "name": "Evidence freshness and reproducibility",
+    "category": "skill",
+    "purpose": "Tie evidence to relevant version, inputs and environment.",
+    "tags": [
+      "CI",
+      "screenshot",
+      "revision",
+      "stale",
+      "evidence",
+      "regression"
+    ],
+    "path": "Skills/Testing/evidence-freshness.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-19",
+    "name": "Keyboard and focus walkthrough",
+    "category": "skill",
+    "purpose": "Start at the actual page entry and navigate using keyboard only.",
+    "tags": [
+      "keyboard",
+      "focus",
+      "accessibility",
+      "tab",
+      "modal",
+      "menu"
+    ],
+    "path": "Skills/Testing/keyboard-journey.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-20",
+    "name": "Visual comparison without false confidence",
+    "category": "skill",
+    "purpose": "Capture equivalent viewport, content, font and state; compare relevant changes.",
+    "tags": [
+      "screenshot",
+      "visual",
+      "regression",
+      "responsive",
+      "comparison"
+    ],
+    "path": "Skills/Testing/visual-regression.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-21",
+    "name": "Credentials and secret hygiene",
+    "category": "skill",
+    "purpose": "Use appropriate secret storage and least privilege.",
+    "tags": [
+      "secret",
+      "tokens",
+      "environment",
+      "credentials",
+      "logging"
+    ],
+    "path": "Skills/Security/secret-handling.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-22",
+    "name": "Dependency and copied asset provenance",
+    "category": "skill",
+    "purpose": "Check official source, actual licence, version, maintenance, dependency tree and need.",
+    "tags": [
+      "supply",
+      "chain",
+      "licence",
+      "license",
+      "packages",
+      "pin",
+      "integrity"
+    ],
+    "path": "Skills/Security/dependency-provenance.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-23",
+    "name": "Animation and rendering performance",
+    "category": "skill",
+    "purpose": "Measure representative motion on intended devices or disclose simulated constraints.",
+    "tags": [
+      "animation",
+      "frame",
+      "performance",
+      "CSS",
+      "layout",
+      "reflow"
+    ],
+    "path": "Skills/Performance/animation-budget.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-24",
+    "name": "Image and font performance",
+    "category": "skill",
+    "purpose": "Choose asset dimensions, formats and fallbacks for actual use.",
+    "tags": [
+      "image",
+      "font",
+      "asset",
+      "responsive",
+      "lazy",
+      "loading",
+      "performance"
+    ],
+    "path": "Skills/Performance/asset-budget.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "SK4-25",
+    "name": "Isolate a UI rendering defect",
+    "category": "skill",
+    "purpose": "Reproduce at affected viewport/state.",
+    "tags": [
+      "CSS",
+      "browser",
+      "debug",
+      "alignment",
+      "overflow",
+      "animation"
+    ],
+    "path": "Skills/Debugging/isolate-ui-defect.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply proportionately; procedure is not proof of completion."
+  },
+  {
+    "id": "REF4-01",
+    "name": "NN/g homepage design principles",
+    "category": "website",
+    "purpose": "First-visit orientation and meaningful homepage content",
+    "tags": [
+      "homepage",
+      "landing",
+      "first",
+      "impression",
+      "copy",
+      "purpose"
+    ],
+    "source": "https://www.nngroup.com/articles/homepage-design-principles/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-02",
+    "name": "NN/g concise web writing",
+    "category": "website",
+    "purpose": "Clear concise and scannable web writing",
+    "tags": [
+      "content",
+      "copy",
+      "text",
+      "brevity",
+      "scannable"
+    ],
+    "source": "https://www.nngroup.com/articles/applying-writing-guidelines-web-pages/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-03",
+    "name": "NN/g legibility readability comprehension",
+    "category": "website",
+    "purpose": "Distinguish readable content and comprehension",
+    "tags": [
+      "typography",
+      "hierarchy",
+      "text",
+      "reading"
+    ],
+    "source": "https://www.nngroup.com/articles/legibility-readability-comprehension/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-04",
+    "name": "NN/g UX copy sizes",
+    "category": "website",
+    "purpose": "Select appropriate length for the task",
+    "tags": [
+      "microcopy",
+      "text",
+      "labels",
+      "information"
+    ],
+    "source": "https://www.nngroup.com/articles/ux-copy-sizes/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-05",
+    "name": "GOV.UK button component",
+    "category": "website",
+    "purpose": "Action labels and button patterns",
+    "tags": [
+      "button",
+      "CTA",
+      "action",
+      "label",
+      "accessibility"
+    ],
+    "source": "https://design-system.service.gov.uk/components/button/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-06",
+    "name": "GOV.UK error message",
+    "category": "website",
+    "purpose": "Specific form feedback",
+    "tags": [
+      "form",
+      "errors",
+      "validation",
+      "recovery"
+    ],
+    "source": "https://design-system.service.gov.uk/components/error-message/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-07",
+    "name": "GOV.UK text input",
+    "category": "website",
+    "purpose": "Form label and hint design",
+    "tags": [
+      "input",
+      "forms",
+      "labels",
+      "hints"
+    ],
+    "source": "https://design-system.service.gov.uk/components/text-input/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-08",
+    "name": "Home Office layout and typography",
+    "category": "website",
+    "purpose": "Readable page structure",
+    "tags": [
+      "typography",
+      "hierarchy",
+      "layout",
+      "accessibility"
+    ],
+    "source": "https://design.homeoffice.gov.uk/accessibility/page-structure/layout-typography",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-09",
+    "name": "Digital.gov visual design accessibility",
+    "category": "website",
+    "purpose": "Visual accessibility guidance",
+    "tags": [
+      "color",
+      "colour",
+      "contrast",
+      "design",
+      "accessibility"
+    ],
+    "source": "https://digital.gov/guides/accessibility-for-teams/visual-design/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-10",
+    "name": "DfE cognitive accessibility",
+    "category": "website",
+    "purpose": "Reduce unnecessary cognitive load",
+    "tags": [
+      "cognitive",
+      "accessibility",
+      "hierarchy",
+      "clarity"
+    ],
+    "source": "https://accessibility.education.gov.uk/guidelines/coga",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-11",
+    "name": "web.dev CSS animations",
+    "category": "website",
+    "purpose": "CSS motion technique and preference support",
+    "tags": [
+      "animation",
+      "CSS",
+      "effects",
+      "motion"
+    ],
+    "source": "https://web.dev/learn/css/animations",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-12",
+    "name": "web.dev transitions",
+    "category": "website",
+    "purpose": "CSS transition techniques",
+    "tags": [
+      "transition",
+      "animation",
+      "interaction",
+      "CSS"
+    ],
+    "source": "https://web.dev/learn/css/transitions",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-13",
+    "name": "web.dev reduced motion",
+    "category": "website",
+    "purpose": "Progressive motion enhancement",
+    "tags": [
+      "motion",
+      "accessibility",
+      "animation",
+      "preference"
+    ],
+    "source": "https://web.dev/articles/prefers-reduced-motion",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-14",
+    "name": "Every Layout primitives",
+    "category": "website",
+    "purpose": "Intrinsic layout ideas; some content paid",
+    "tags": [
+      "responsive",
+      "layout",
+      "composition",
+      "CSS"
+    ],
+    "source": "https://every-layout.dev/layouts/",
+    "status": "reference-checked",
+    "review_date": "2026-12-12",
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Search result inspected; full implementation not audited."
+  },
+  {
+    "id": "REF4-15",
+    "name": "IBM Carbon Design System",
+    "category": "website",
+    "purpose": "Enterprise design and data interaction references",
+    "tags": [
+      "design",
+      "system",
+      "typography",
+      "data",
+      "dashboard"
+    ],
+    "source": "https://carbondesignsystem.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-16",
+    "name": "Shopify Polaris",
+    "category": "website",
+    "purpose": "Commerce workflow component reference",
+    "tags": [
+      "commerce",
+      "admin",
+      "navigation",
+      "forms",
+      "design"
+    ],
+    "source": "https://polaris.shopify.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-17",
+    "name": "US Web Design System",
+    "category": "website",
+    "purpose": "Public-service component and design reference",
+    "tags": [
+      "design",
+      "system",
+      "accessibility",
+      "tokens",
+      "forms"
+    ],
+    "source": "https://designsystem.digital.gov/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-18",
+    "name": "Adobe Spectrum",
+    "category": "website",
+    "purpose": "Product interface pattern reference",
+    "tags": [
+      "design",
+      "system",
+      "tokens",
+      "typography",
+      "interaction"
+    ],
+    "source": "https://spectrum.adobe.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-19",
+    "name": "Material Design",
+    "category": "website",
+    "purpose": "Mobile and cross-device design ideas",
+    "tags": [
+      "mobile",
+      "layout",
+      "interaction",
+      "motion",
+      "tokens"
+    ],
+    "source": "https://m3.material.io/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-20",
+    "name": "Apple Human Interface Guidelines",
+    "category": "website",
+    "purpose": "Platform-specific design reference",
+    "tags": [
+      "mobile",
+      "desktop",
+      "UI",
+      "accessibility",
+      "motion"
+    ],
+    "source": "https://developer.apple.com/design/human-interface-guidelines/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-21",
+    "name": "Open Props",
+    "category": "website",
+    "purpose": "Optional design primitives",
+    "tags": [
+      "CSS",
+      "tokens",
+      "color",
+      "typography",
+      "animation"
+    ],
+    "source": "https://open-props.style/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-22",
+    "name": "MDN CSS logical properties",
+    "category": "website",
+    "purpose": "Writing-direction-aware layout reference",
+    "tags": [
+      "CSS",
+      "responsive",
+      "layout",
+      "alignment",
+      "direction"
+    ],
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_logical_properties_and_values",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-23",
+    "name": "MDN native dialog",
+    "category": "website",
+    "purpose": "Native dialog implementation reference",
+    "tags": [
+      "modal",
+      "dialog",
+      "native",
+      "focus"
+    ],
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-24",
+    "name": "MDN SVG",
+    "category": "website",
+    "purpose": "Vector implementation reference",
+    "tags": [
+      "SVG",
+      "logo",
+      "vector",
+      "icons"
+    ],
+    "source": "https://developer.mozilla.org/en-US/docs/Web/SVG",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-25",
+    "name": "WAI tutorials",
+    "category": "website",
+    "purpose": "Task-specific accessibility guidance",
+    "tags": [
+      "accessibility",
+      "images",
+      "forms",
+      "navigation",
+      "tables"
+    ],
+    "source": "https://www.w3.org/WAI/tutorials/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-26",
+    "name": "WebAIM contrast checker",
+    "category": "website",
+    "purpose": "Contrast calculation reference",
+    "tags": [
+      "contrast",
+      "color",
+      "accessibility",
+      "checker"
+    ],
+    "source": "https://webaim.org/resources/contrastchecker/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-27",
+    "name": "Playwright visual comparisons",
+    "category": "website",
+    "purpose": "Repeatable visual regression reference",
+    "tags": [
+      "visual",
+      "screenshot",
+      "regression",
+      "browser",
+      "tests"
+    ],
+    "source": "https://playwright.dev/docs/test-snapshots",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-28",
+    "name": "Playwright locators",
+    "category": "website",
+    "purpose": "Interaction test locator guidance",
+    "tags": [
+      "browser",
+      "test",
+      "locators",
+      "accessible",
+      "role"
+    ],
+    "source": "https://playwright.dev/docs/locators",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-29",
+    "name": "Chrome DevTools performance",
+    "category": "website",
+    "purpose": "Performance investigation reference",
+    "tags": [
+      "performance",
+      "rendering",
+      "trace",
+      "animation"
+    ],
+    "source": "https://developer.chrome.com/docs/devtools/performance/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-30",
+    "name": "Fontsource",
+    "category": "website",
+    "purpose": "Font sourcing and self-hosting lead; verify each licence",
+    "tags": [
+      "fonts",
+      "typography",
+      "self",
+      "hosted"
+    ],
+    "source": "https://fontsource.org/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-31",
+    "name": "Heroicons",
+    "category": "website",
+    "purpose": "Icon library lead; check source licence",
+    "tags": [
+      "icon",
+      "SVG",
+      "assets",
+      "frontend"
+    ],
+    "source": "https://heroicons.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-32",
+    "name": "Tabler Icons",
+    "category": "website",
+    "purpose": "Icon library lead; check source licence",
+    "tags": [
+      "icon",
+      "SVG",
+      "assets",
+      "frontend"
+    ],
+    "source": "https://tabler.io/icons",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-33",
+    "name": "OpenMoji",
+    "category": "website",
+    "purpose": "Illustration lead; verify licence and attribution",
+    "tags": [
+      "illustrations",
+      "icons",
+      "emoji",
+      "assets"
+    ],
+    "source": "https://openmoji.org/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-34",
+    "name": "Happy Hues",
+    "category": "website",
+    "purpose": "Palette inspiration, not contrast certification",
+    "tags": [
+      "palette",
+      "color",
+      "inspiration",
+      "typography"
+    ],
+    "source": "https://www.happyhues.co/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-35",
+    "name": "Type Scale",
+    "category": "website",
+    "purpose": "Type scale exploration lead",
+    "tags": [
+      "typography",
+      "font",
+      "hierarchy",
+      "scale"
+    ],
+    "source": "https://typescale.com/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-36",
+    "name": "CSS-Tricks Almanac",
+    "category": "website",
+    "purpose": "CSS technique research lead; confirm against current standards",
+    "tags": [
+      "CSS",
+      "layout",
+      "animation",
+      "reference"
+    ],
+    "source": "https://css-tricks.com/almanac/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-37",
+    "name": "Design Tokens Community Group",
+    "category": "website",
+    "purpose": "Token interchange research lead",
+    "tags": [
+      "design",
+      "token",
+      "interoperability",
+      "colour",
+      "typography"
+    ],
+    "source": "https://www.designtokens.org/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-38",
+    "name": "GitHub Open Source Guides",
+    "category": "website",
+    "purpose": "Open-source project governance lead",
+    "tags": [
+      "licence",
+      "open",
+      "source",
+      "contribution",
+      "maintainability"
+    ],
+    "source": "https://opensource.guide/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-39",
+    "name": "OWASP dependency-check",
+    "category": "website",
+    "purpose": "Dependency scanning research lead",
+    "tags": [
+      "dependency",
+      "security",
+      "vulnerability",
+      "audit"
+    ],
+    "source": "https://owasp.org/www-project-dependency-check/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-40",
+    "name": "OpenSSF Scorecard",
+    "category": "website",
+    "purpose": "Repository risk signals, not certification",
+    "tags": [
+      "security",
+      "supply",
+      "chain",
+      "repository",
+      "evaluation"
+    ],
+    "source": "https://scorecard.dev/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-41",
+    "name": "Testing Library",
+    "category": "website",
+    "purpose": "User-oriented test research lead",
+    "tags": [
+      "testing",
+      "component",
+      "user",
+      "behavior",
+      "accessibility"
+    ],
+    "source": "https://testing-library.com/docs/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-42",
+    "name": "Hypothesis",
+    "category": "website",
+    "purpose": "Property-based testing research lead",
+    "tags": [
+      "testing",
+      "property",
+      "invariant",
+      "Python"
+    ],
+    "source": "https://hypothesis.readthedocs.io/",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "REF4-43",
+    "name": "Git worktree documentation",
+    "category": "website",
+    "purpose": "Isolated working tree guidance",
+    "tags": [
+      "git",
+      "worktree",
+      "isolation",
+      "branches",
+      "parallel"
+    ],
+    "source": "https://git-scm.com/docs/git-worktree",
+    "status": "candidate",
+    "review_date": null,
+    "licence": "Verify individual terms and redistribution rights before reuse",
+    "limitations": "Reference only; no code imported. Not fetched this session; verify availability, terms and fit."
+  },
+  {
+    "id": "DES4-01",
+    "name": "Content and first impression",
+    "category": "skill",
+    "purpose": "Contextual design guidance and evidence checks.",
+    "tags": [
+      "landing",
+      "hero",
+      "concise",
+      "text",
+      "copy"
+    ],
+    "path": "../05-Design-System/UI/Content-and-First-Impression.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply only relevant sections."
+  },
+  {
+    "id": "DES4-02",
+    "name": "Brand and logo direction",
+    "category": "skill",
+    "purpose": "Contextual design guidance and evidence checks.",
+    "tags": [
+      "logo",
+      "wordmark",
+      "identity"
+    ],
+    "path": "../05-Design-System/UI/Brand-and-Logo.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply only relevant sections."
+  },
+  {
+    "id": "DES4-03",
+    "name": "Action system guidance",
+    "category": "skill",
+    "purpose": "Contextual design guidance and evidence checks.",
+    "tags": [
+      "button",
+      "alignment",
+      "action",
+      "states"
+    ],
+    "path": "../05-Design-System/UI/Action-System.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply only relevant sections."
+  },
+  {
+    "id": "DES4-04",
+    "name": "Whole-experience coherence",
+    "category": "skill",
+    "purpose": "Contextual design guidance and evidence checks.",
+    "tags": [
+      "flow",
+      "layout",
+      "structure",
+      "color",
+      "journey"
+    ],
+    "path": "../05-Design-System/UI/Whole-Experience.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply only relevant sections."
+  },
+  {
+    "id": "DES4-05",
+    "name": "Owner UI anti-slop checks",
+    "category": "skill",
+    "purpose": "Contextual design guidance and evidence checks.",
+    "tags": [
+      "anti",
+      "slop",
+      "predictable",
+      "text",
+      "logo",
+      "button",
+      "motion",
+      "colour"
+    ],
+    "path": "../05-Design-System/UI/Owner-Preferences.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Apply only relevant sections."
+  },
+  {
+    "id": "TPL4-First-view-and-content-map",
+    "name": "First-view and content map",
+    "category": "template",
+    "purpose": "First-view and content map for a compact design record",
+    "tags": [
+      "design",
+      "UI",
+      "First",
+      "view",
+      "and",
+      "content",
+      "map"
+    ],
+    "path": "Templates/First-view-and-content-map.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Optional; consolidate into project state."
+  },
+  {
+    "id": "TPL4-Visual-system-contract",
+    "name": "Visual system contract",
+    "category": "template",
+    "purpose": "Visual system contract for a compact design record",
+    "tags": [
+      "design",
+      "UI",
+      "Visual",
+      "system",
+      "contract"
+    ],
+    "path": "Templates/Visual-system-contract.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Optional; consolidate into project state."
+  },
+  {
+    "id": "TPL4-Rendered-owner-audit",
+    "name": "Rendered owner audit",
+    "category": "template",
+    "purpose": "Rendered owner audit for a compact design record",
+    "tags": [
+      "design",
+      "UI",
+      "Rendered",
+      "owner",
+      "audit"
+    ],
+    "path": "Templates/Rendered-owner-audit.md",
+    "source": "Framework-authored",
+    "status": "draft",
+    "licence": "Owner-controlled",
+    "limitations": "Optional; consolidate into project state."
+  }
+]
