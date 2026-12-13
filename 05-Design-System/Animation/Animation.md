@@ -8,4 +8,6 @@ Evidence: test normal/reduced motion, rapid repeated actions and interrupted tra
 
 Owner emphasis: verify that the intended animation actually triggers and ends. Test ordinary motion as well as reduced motion; check rapid reversal, navigation and script failure. A CSS declaration is not evidence of rendered behaviour. Remove non-working or pointless motion rather than piling on more effects.
 
+Optional high-craft effects: when an interface benefits from motion, search by the actual interaction (e.g. checkbox check, text state swaps or toast open/close), or consult the short catalogue at `08-Frontend-Library/Animations/Craft-Effects.md`. Retrieve only the selected recipe. These are options, not mandatory effects; the static interface must work first.
+
 **END OF MODULE**

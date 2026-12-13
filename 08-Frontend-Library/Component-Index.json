@@ -1215,5 +1215,548 @@
     "licence": "Owner-controlled",
     "status": "draft",
     "limitations": "Check actual size, accessible labelling and brand/trademark rights; never treat study marks as approved logos."
+  },
+  {
+    "id": "UI-CRAFT-01",
+    "name": "3D tilt",
+    "category": "component",
+    "purpose": "Give an optional product preview tactile depth, not navigation or essential information.",
+    "tags": [
+      "depth",
+      "perspective",
+      "pointer",
+      "parallax",
+      "card",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Hover-Effects/3d-tilt/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-02",
+    "name": "Number pop-in",
+    "category": "component",
+    "purpose": "Acknowledge a genuine changed count or metric.",
+    "tags": [
+      "numeric",
+      "counter",
+      "count",
+      "badge",
+      "value",
+      "change",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Micro-Interactions/number-pop-in/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-03",
+    "name": "Text state swaps",
+    "category": "component",
+    "purpose": "Communicate a real transition such as Save to Saved.",
+    "tags": [
+      "button",
+      "label",
+      "status",
+      "copy",
+      "saved",
+      "state",
+      "crossfade",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Transitions/text-state-swaps/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-04",
+    "name": "Confetti burst",
+    "category": "component",
+    "purpose": "Celebrate a genuinely meaningful completed milestone, not routine actions.",
+    "tags": [
+      "celebration",
+      "particles",
+      "reward",
+      "achievement",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Micro-Interactions/confetti-burst/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-05",
+    "name": "Gooey plus reveal",
+    "category": "component",
+    "purpose": "Reveal optional related creation actions without hiding their meaning.",
+    "tags": [
+      "expand",
+      "add",
+      "actions",
+      "blob",
+      "svg",
+      "morph",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Micro-Interactions/gooey-plus-reveal/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-06",
+    "name": "Icon swap",
+    "category": "component",
+    "purpose": "Show a real control state change, e.g. play/pause.",
+    "tags": [
+      "toggle",
+      "icon",
+      "replace",
+      "crossfade",
+      "play",
+      "pause",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Transitions/icon-swap/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-07",
+    "name": "Success check",
+    "category": "component",
+    "purpose": "Confirm a completed action using a short checkmark draw.",
+    "tags": [
+      "confirmation",
+      "tick",
+      "svg",
+      "stroke",
+      "draw",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Micro-Interactions/success-check/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-08",
+    "name": "Avatar group hover",
+    "category": "component",
+    "purpose": "Offer extra participant context in a compact group.",
+    "tags": [
+      "people",
+      "profile",
+      "avatar",
+      "overlap",
+      "expand",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Hover-Effects/avatar-group-hover/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-09",
+    "name": "Card stack hover",
+    "category": "component",
+    "purpose": "Preview a small collection while keeping the underlying content accessible.",
+    "tags": [
+      "stack",
+      "layered",
+      "cards",
+      "fan",
+      "reveal",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Hover-Effects/card-stack-hover/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-10",
+    "name": "Error state shake",
+    "category": "component",
+    "purpose": "Draw attention to a failed validation without blaming the user.",
+    "tags": [
+      "invalid",
+      "validation",
+      "form",
+      "feedback",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Micro-Interactions/error-state-shake/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-11",
+    "name": "Input clear with dissolve",
+    "category": "component",
+    "purpose": "Acknowledge clearing an editable value.",
+    "tags": [
+      "search",
+      "field",
+      "reset",
+      "erase",
+      "clear",
+      "fade",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Micro-Interactions/input-clear-dissolve/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-12",
+    "name": "Skeleton loader and reveal",
+    "category": "component",
+    "purpose": "Maintain layout while real asynchronous content loads.",
+    "tags": [
+      "loading",
+      "placeholder",
+      "content",
+      "fetch",
+      "shimmer",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Transitions/skeleton-loader-reveal/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-13",
+    "name": "Text reveal",
+    "category": "component",
+    "purpose": "Introduce a short text block without impeding reading.",
+    "tags": [
+      "headline",
+      "entrance",
+      "fade",
+      "translate",
+      "typography",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Transitions/text-reveal/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-14",
+    "name": "Shimmer text",
+    "category": "component",
+    "purpose": "Give a rare, short highlight to nonessential text.",
+    "tags": [
+      "highlight",
+      "gradient",
+      "text",
+      "sweep",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Transitions/shimmer-text/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-15",
+    "name": "Organic shimmer",
+    "category": "component",
+    "purpose": "Add restrained depth to a nonessential surface or placeholder.",
+    "tags": [
+      "soft",
+      "light",
+      "gradient",
+      "sweep",
+      "surface",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Transitions/organic-shimmer/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-16",
+    "name": "Dropdown menu morph",
+    "category": "component",
+    "purpose": "Connect a trigger to a revealed menu or disclosure panel.",
+    "tags": [
+      "popover",
+      "disclosure",
+      "menu",
+      "expand",
+      "shape",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Transitions/dropdown-menu-morph/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-17",
+    "name": "Toast open/close",
+    "category": "component",
+    "purpose": "Communicate nonblocking status or completion.",
+    "tags": [
+      "notification",
+      "snackbar",
+      "enter",
+      "exit",
+      "dismiss",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Transitions/toast-open-close/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-18",
+    "name": "Like button",
+    "category": "component",
+    "purpose": "Acknowledge a real reversible preference.",
+    "tags": [
+      "heart",
+      "favourite",
+      "favorite",
+      "pressed",
+      "toggle",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Micro-Interactions/like-button/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-19",
+    "name": "Learn more hover",
+    "category": "component",
+    "purpose": "Reinforce the affordance of a meaningful link.",
+    "tags": [
+      "link",
+      "arrow",
+      "underline",
+      "CTA",
+      "navigation",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Hover-Effects/learn-more-hover/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
+  },
+  {
+    "id": "UI-CRAFT-20",
+    "name": "Checkbox check",
+    "category": "component",
+    "purpose": "Make a selected option feel responsive while preserving native control behavior.",
+    "tags": [
+      "native",
+      "checkbox",
+      "tick",
+      "draw",
+      "selection",
+      "motion",
+      "animation",
+      "micro-interaction"
+    ],
+    "path": "Animations/Micro-Interactions/checkbox-check/README.md",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "dependencies": [],
+    "source": "Framework-authored recipe; effect name from owner-supplied Charles Liu screenshot",
+    "licence": "Owner-controlled",
+    "status": "draft",
+    "limitations": "Implementation recipe only; adapt and verify in target project. Not a browser-tested preview."
   }
 ]
