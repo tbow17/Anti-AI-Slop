@@ -1,12 +1,13 @@
-# Start here
+# Start the full workflow
 
-1. Read `01-Core/Mandatory-Rules.md` in full. It is always active. Read `VERSION` and `01-Core/Instruction-Priority.md`. Do not load every specialist file at once.
-2. Locate the actual framework and project paths. Verify the manifest using the local tool if available. Retrieve core and each active card in bounded reads; confirm the ending marker, recover any truncation before dependent work, and record the exact paths and version. File existence and hashes do not prove comprehension. Report inaccessible tools or material.
-3. Identify the work mode, intended delivery state, scope, existing files and unresolved facts. Read `01-Core/Execution-Modes.md` and `01-Core/Decision-Authority.md`. Select applicability using `01-Core/Applicability.md`, not a preset project type.
-4. Initialise or recover the single project state using `01-Core/Compliance.md`. Inspect the actual workspace and version control; do not overwrite unrelated changes. Run `status` and reconcile prior evidence before resuming. Use the manual fallback if needed.
-5. Open the current phase card in `02-Workflow/`. It tells you which standards to consult. Load applicable standards and resource entries in bounded reads when their trigger occurs. For resource discovery use `11-CLI/Commands/anti_ai_slop.py find` or the manual index `09-Resource-Router/Indexes/Quick-Index.md`. Start with 3–5 relevant results; do not load whole libraries. For frontend work consult `08-Frontend-Library/README.md` only when needed. Record consultation in the same state or linked evidence. Use the phase gate before dependent progression; if blocked, continue only genuinely independent authorised work.
-6. State the intended next step, authority boundaries and blockers concisely. Do the work; collect actual evidence. Do not report a gate as passed merely because you opened a file or created a report.
+For a new task, choose the route in [SKILL.md](SKILL.md) first.
 
-Read `06-Verification/README.md` for CLI or manual usage. If no filesystem is accessible, request the relevant content or disclose the limitation; do not claim the framework is operating. If the host cannot persist project state, return a concise recovery record for the owner. For recovery after context loss, repeat steps 1–5. The framework itself must not be edited to bypass a requirement.
+1. Locate the framework and project. Read `VERSION`, `01-Core/Mandatory-Rules.md` and `01-Core/Instruction-Priority.md`. Check the manifest when local execution is available. Read core and active cards through their ending markers, recover truncation, and record the actual paths and version.
+2. Inspect the workspace and current Git changes. Establish the objective, scope, target, mode and authority using `01-Core/Execution-Modes.md` and `01-Core/Decision-Authority.md`. Apply the risk triggers in `01-Core/Applicability.md`.
+3. Initialise or recover the single project record using `01-Core/Compliance.md`. Check status against source and current evidence before resuming. After context loss, recover the active phase, scope, authority and outstanding gates. Reopen only missing, changed or newly relevant instructions.
+4. Read the current card in `02-Workflow/` and the standards it triggers. Use the skill entry's compact resource search when needed. Log consultations with the project evidence. Check the phase gate before dependent work and keep safe independent work moving when blocked.
+5. State the next authorised action and material blockers. Collect actual evidence as work proceeds. A file read or hash cannot establish comprehension or satisfy an acceptance criterion.
+
+Use the [verification guide](06-Verification/README.md) for local or advisory checks. If essential files or tools are unavailable, report the gap and pause affected work. If state cannot persist, return a compact recovery record. Keep the framework read-only during project use.
 
 **End of entry point.**

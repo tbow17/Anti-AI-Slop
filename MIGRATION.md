@@ -1,3 +1,9 @@
+# V2 to V3
+
+Install the V3 package in a fresh directory. Keep the V2 copy and its project evidence for active work. If you move a gated project to V3, set aside the V2 state, initialise V3 state, reconcile current scope/risk/authority and re-record current evidence under V3. The verifier rejects a version mismatch. Formal gate definitions and state schema are unchanged.
+
+Start at [SKILL.md](SKILL.md). For a new routine change it gives a short workflow without creating verifier state. Existing gated projects and consequential work continue through [START_HERE.md](START_HERE.md). The default search and JSON formats are unchanged. Agents can request `find --compact` when only routes are needed.
+
 # V1 to V2 — migration and safeguards
 
 V1 remains historically separate. Do not mix its active instructions with V2. The V2 branch/package intentionally removes model-specific entry files and preset project types. Use START_HERE as the universal entry point. V2 keeps the substantive protections, reorganised by trigger and phase, but explicitly changes the following decisions: bounded contextual reading instead of loading all 17 files; autonomous execution with recorded delegation; evidence-backed mandatory acceptance instead of forced 10/10 scoring; proportionate records; review convergence; project-characteristic triggers and separate resource/design systems. No external knowledge system required. No experiment-specific details, results or private project evidence are included.

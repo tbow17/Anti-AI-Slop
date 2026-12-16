@@ -1,14 +1,14 @@
-# Anti-AI-Slop — V2
+# Anti-AI-Slop V3
 
-**Version:** 2.0.0-draft.8 | Review candidate, not a validated production standard.
+**Version 3.0.0** | Portable Agent Skill and engineering framework.
 
 A model-independent, technology-independent engineering operating framework. It combines concise operating rules, contextual standards, resource discovery, deliberate design and evidence-based verification. It applies to any software task, scaling obligations by actual characteristics and consequences rather than preset project categories.
 
 ## Start
 
-**App users:** upload the skill ZIP where custom skills are supported; otherwise use the accessible-file fallback. See [installation](10-Installation/README.md). The universal [SKILL.md](SKILL.md) activates the framework without vendor-specific instructions.
+Download the [V3 skill ZIP](https://github.com/tbow17/Anti-AI-Slop/releases/download/v3.0.0/anti-ai-slop-v3.0.0.zip) from the release. Upload it where your host supports custom skills, or make the extracted folder accessible and ask your agent to use [SKILL.md](SKILL.md). Follow the [installation guide](10-Installation/README.md) for supported setup paths.
 
-Read [START_HERE.md](START_HERE.md). Keep the entire framework available to the agent and separate from application files and project records. The framework is read-only during a project. For a local workspace, place this directory at `Anti-AI-Slop/` in the project root or use a separate accessible path. Pin its version; do not silently update a project mid-task. Explicitly ask the agent to read the entry point at each new session. There are no model-specific files or mandatory AI APIs.
+Routine local changes use the skill card and a targeted check. Larger, uncertain or consequential work follows the [full workflow](START_HERE.md), with phase cards, project records and evidence gates. Pin the version for each project and keep the framework separate from application files and project records.
 
 ## Structure
 
@@ -40,18 +40,12 @@ See [verification usage](06-Verification/README.md) for configuration, risk acti
 
 ## Resource search (optional)
 
-`python Anti-AI-Slop/11-CLI/Commands/anti_ai_slop.py find "animated button"` returns a short metadata shortlist. Use [manual routing](09-Resource-Router/Indexes/Quick-Index.md) without Python. No external resource is automatically executed.
+`python Anti-AI-Slop/11-CLI/Commands/anti_ai_slop.py find "animated button" --compact --limit 3` returns three or fewer metadata leads. Use [manual routing](09-Resource-Router/Indexes/Quick-Index.md) without Python. No external resource is automatically executed.
 
 ## Working records
 
 Use one project-local `.engineering/state.json` and evidence files. Keep secrets, personal data and restricted artefacts out. Separate canonical framework, project evidence and reusable knowledge. A significant change to scope, relevant code or dependencies may invalidate prior evidence. Record real results and preserve meaningful Git checkpoints. Commit state only if appropriate for the project's confidentiality rules; do not publish sensitive evidence.
 
-## Review status
+## Validation
 
-The core, workflow, standards and initial local verification tooling are implemented as a V2 review candidate. The design and resource libraries are expanded draft material, not a complete curated collection. Owner-specific visual preferences are integrated in `05-Design-System/UI/Owner-Preferences.md`. The framework's effect on agent compliance and product quality remains unproven. V1 should be retained unchanged in version history. Read [MIGRATION.md](MIGRATION.md) and [CHANGELOG.md](CHANGELOG.md) before adopting.
-
-## Verification and motion expansion
-
-See [TEST-RESULTS.md](TEST-RESULTS.md) for local validation, a non-visual acceptance trial and remaining host-specific limitations. This is a file-based skill, not a website. UI resources are optional and only loaded for relevant work. Draft.7 adds 20 individually indexed high-craft motion recipes, with no change to the core.
-
-Draft.8 adds seven optional external motion/media project references and short adoption cards. No new dependencies, mandatory instructions or automatically installed integrations.
+See [test results](TEST-RESULTS.md) for local checks, context measurements and remaining host limits. The [V3 review](V3-REVIEW.md) documents prior usage evidence and findings from other skills. See the [changelog](CHANGELOG.md) and [migration guide](MIGRATION.md) when upgrading.

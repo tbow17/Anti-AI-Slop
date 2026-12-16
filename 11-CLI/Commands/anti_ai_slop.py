@@ -9,11 +9,19 @@ def module(name,path):
     spec=importlib.util.spec_from_file_location(name,path)
     m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 
-def check_package():
+def check_integrity():
     verifier=module('aas_verify',VERIFIER)
     errors=verifier.integrity()
     if errors: raise ValueError('; '.join(errors))
-    return module('aas_search',ROOT/'09-Resource-Router/Search/search.py').entries()
+
+
+def resource_index():
+    return module('aas_search',ROOT/'09-Resource-Router/Search/search.py')
+
+
+def check_package():
+    check_integrity()
+    return resource_index().entries()
 
 def install(destination):
     dest=destination.expanduser().resolve()
@@ -39,17 +47,27 @@ def main(argv=None):
         return subprocess.call([sys.executable,str(VERIFIER),forward[args[0]],*args[1:]])
     p=argparse.ArgumentParser(description=__doc__,epilog='Verifier commands: '+', '.join(forward)+'. Run each with --help.')
     sub=p.add_subparsers(dest='action',required=True)
-    f=sub.add_parser('find'); f.add_argument('query'); f.add_argument('--category',choices=['skill','component','asset','website','external-project','template']); f.add_argument('--limit',type=int,default=5); f.add_argument('--json',action='store_true')
+    find=sub.add_parser('find')
+    find.add_argument('query')
+    find.add_argument('--category',choices=['skill','component','asset','website','external-project','template'])
+    find.add_argument('--limit',type=int,default=5)
+    output=find.add_mutually_exclusive_group()
+    output.add_argument('--json',action='store_true')
+    output.add_argument('--compact',action='store_true',help='One line per result with its ID, name, status and route.')
     sub.add_parser('doctor'); sub.add_parser('version'); sub.add_parser('uninstall')
     for action in ('install','update'):
         a=sub.add_parser(action); a.add_argument('--destination',type=Path,required=True)
     a=p.parse_args(args)
     try:
         if a.action=='find':
-            check_package()
-            m=module('aas_search',ROOT/'09-Resource-Router/Search/search.py'); hits=m.search(a.query,a.category,a.limit)
+            check_integrity()
+            hits=resource_index().search(a.query,a.category,a.limit)
             if a.json: print(json.dumps(hits,indent=2,ensure_ascii=False))
             elif not hits: print('No metadata match. Refine the query; consult applicable standards and primary sources.')
+            elif a.compact:
+                for hit in hits:
+                    route=hit.get('path',hit['source'])
+                    print(f"{hit['id']} | {hit['name']} | {hit['status']} | {route}")
             else:
                 for x in hits: print(f"{x['id']} | {x['name']} | {x['status']}\n  {x['purpose']}\n  {x.get('path',x.get('source',''))}")
                 print('Search leads only; inspect scope, provenance, licence and limitations before adoption.')

@@ -1,6 +1,6 @@
 # Permanent operating rules
 
-These rules apply throughout every task. Detailed standards are activated by the actual work. A higher instruction or safety restriction remains binding; this framework grants no new permissions.
+These rules apply throughout the full workflow. For routine changes, use the safeguards in the skill entry. Detailed standards are activated by the actual work. A higher instruction or safety restriction remains binding; this framework grants no new permissions.
 
 **CORE-01 — Outcome and evidence.** Identify the requested result, constraints, scope, delivery target and measurable acceptance criteria before material implementation. Distinguish verified facts, assumptions, proposals and unknowns. Never fabricate actions, research, sources, functionality, tests, product claims, customer feedback, approvals or completion. Evidence must describe the actual version and environment assessed.
 
