@@ -35,7 +35,12 @@ def run():
             elif id=='UI-MODAL-01':
                 page.locator('#open').click(); assert page.locator('dialog').evaluate('(e)=>e.open'); page.keyboard.press('Escape'); assert not page.locator('dialog').evaluate('(e)=>e.open'); assert page.locator('#open').evaluate('(e)=>e===document.activeElement')
             elif id=='UI-NAV-01':
-                page.get_by_role('link',name='Details').click(); assert page.url.endswith('#details')
+                for width in (320,1440):
+                    page.set_viewport_size({'width':width,'height':800})
+                    page.get_by_role('link',name='Details').click()
+                    page.wait_for_function("location.hash === '#details' && document.querySelector('[aria-current=location]')?.hash === '#details'")
+                    page.get_by_role('link',name='Overview').click()
+                    page.wait_for_function("location.hash === '#overview' && document.querySelector('[aria-current=location]')?.hash === '#overview'")
             elif id=='UI-LOAD-01':
                 assert page.locator('.indicator').evaluate('(e)=>getComputedStyle(e).animationName')=='none'
             elif id=='UI-MOTION-01':

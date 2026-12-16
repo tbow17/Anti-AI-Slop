@@ -1,3 +1,11 @@
+# 4.0.0
+
+- Added intent and Design Read checkpoints, a three-tier frontend system, opt-in subgoal tracking and separate behavioral evidence checks.
+- Added reproducible instruction-size measurements, cache-aware host guidance, a stable core export and a bounded recovery pointer.
+- Added structured gate and schema consistency checks to the local package diagnostics.
+- Added a single-file UI audit skill for critique without loading the engineering workflow.
+- Corrected accessible current-location state in the responsive-navigation example and added mobile and desktop regression coverage. Removed leftover template placeholders from component guidance.
+
 # 3.0.0
 
 - Added a short skill entry path for tightly scoped, verifiable local changes. Existing gated work and changes with material uncertainty or consequences still use the full workflow.

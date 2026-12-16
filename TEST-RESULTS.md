@@ -1,3 +1,9 @@
+# 4.0.0
+
+Windows with Python 3.15.2 and Chromium 159.0.8154.59. **41 verifier tests passed**, **27 CLI/package tests passed**, and **34 Chromium previews passed**. The existing symlink privilege test was skipped. The V4 tests cover exact prefix matching, capped recovery, literal conflict findings, evidence freshness and dependency cycles. Responsive navigation also reached Details with JavaScript disabled without announcing an incorrect current location.
+
+The [benchmark](BENCHMARKS.md) covers two tokenizer encodings and documents the React reference attempt. Provider usage and multi-turn cache behavior remain unverified. The [original proposal](V4-SPEC.md) contains targets and hypotheses. Consult the implemented commands and recorded results for verified behavior.
+
 # 3.0.0 — 16 December 2026
 
 ## Windows validation

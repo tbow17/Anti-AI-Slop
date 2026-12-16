@@ -2,7 +2,7 @@
 name: anti-ai-slop
 description: Apply risk-based engineering checks to software builds, fixes, UI work and code reviews. Use for scoped changes, verification or release readiness.
 metadata:
-  version: "3.0.0"
+  version: "4.0.0"
 ---
 # Anti-AI-Slop
 

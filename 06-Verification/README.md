@@ -19,6 +19,18 @@ The fingerprint is a conservative whole-project source snapshot excluding the lo
 
 No runtime hooks or CI are installed. The CLI cannot block arbitrary writes. Optionally integrate `check --phase Planning` or `check --phase Completion` into an authorised environment's stage transition or release workflow. Local hooks can be bypassed and should not block legitimate intermediate recovery commits. For meaningful enforcement, use the host's approved tool controller or protected integration checks; do not claim those are enabled unless verified. If tooling unavailable, manually review active gate requirements and actual evidence, record limitations and keep blocked work separate. Do not declare an unverified gate passed.
 
+## Bounded recovery
+
+`recovery --project PATH` emits a read-only JSON pointer under the [recovery schema](Schemas/recovery.schema.json). It preserves counts when a list is shortened. Read the canonical state and run `status` before continuing gated work. See the [context guide](../CONTEXT-GUIDE.md#recover-after-context-loss).
+
+## Optional V4 assessment
+
+Keep scope and phase state in the existing project record. Use [the optional V4 task schema](Schemas/state.v4.json) for intent, Design Read, subgoals and separate completion, compliance, craft and alignment judgments. Evidence entries take a project-relative path and the file's SHA-256. If UI craft does not apply, record `not_applicable` with no Design Read. `grade assessment.json --project PATH` checks recorded values, graph dependencies and current evidence files. Human or independent review still grades the actual artifact.
+
+`lint-conflicts` checks structured policy and looks for explicit uppercase directives with an identical subject and action but opposite polarity, plus divergent `Definition of …:` lines. Review conditional or paraphrased rules manually. `stable-prefix --against saved-prefix.txt` compares the local pinned block to supplied bytes. `benchmark --encoding cl100k_base` measures local text.
+
+For a portable handoff, use the [V4 handoff schema](Schemas/handoff.v4.json) and `recovery --handoff PATH`. This compacts JSON and enforces 400 tokens under both benchmark encodings. Set `cache_prefix_hash` to the SHA-256 of the bytes emitted by `stable-prefix`. The verifier rejects a mismatch. Payloads at most 400 UTF-8 bytes fit both encodings without an extra dependency. For longer payloads the tool requires optional tiktoken. Oversize records fail with an explanation so a material blocker is never silently dropped. Appended recovery data must stay after the pinned block. Ordinary `recovery --project PATH` remains a separate state pointer with a 2 KiB ceiling.
+
 ## Framework self-tests
 
 `python -m unittest discover -s <framework>/06-Verification/Tests -v`

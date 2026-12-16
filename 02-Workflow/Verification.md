@@ -3,6 +3,8 @@
 ## Before and during work
 Run actual acceptance, failure, regression and integration tests as applicable. Exercise primary user journeys, accessible interaction, security and recovery; distinguish mock/local from live.
 
+Check artifact completion and explicit constraints separately using [behavioral checks](../06-Verification/Behavioral-Checks.md).
+
 ## Consult now
 03-Standards/Testing/Testing.md; applicable specialist standards; 06-Verification/README.md. Also consult any newly triggered standard; recover truncated content.
 

@@ -1,0 +1,115 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "4.0"
+    },
+    "profile": {
+      "enum": [
+        "frontier",
+        "standard",
+        "explicit"
+      ]
+    },
+    "source": {
+      "enum": [
+        "recovered",
+        "rederived"
+      ]
+    },
+    "task": {
+      "type": "string",
+      "minLength": 1
+    },
+    "intent_confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "clarifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "minLength": 1
+          },
+          "a": {
+            "type": "string",
+            "minLength": 1
+          },
+          "at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "q",
+          "a"
+        ]
+      }
+    },
+    "subgoals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "done",
+              "blocked",
+              "invalidated"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "required": [
+          "id",
+          "status"
+        ]
+      }
+    },
+    "design_read": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "cache_prefix_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "version",
+    "profile",
+    "source",
+    "task",
+    "intent_confidence",
+    "clarifications",
+    "subgoals",
+    "design_read",
+    "open_questions",
+    "cache_prefix_hash"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Anti-AI-Slop V4 bounded handoff"
+}

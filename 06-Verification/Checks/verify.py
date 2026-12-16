@@ -12,11 +12,13 @@ import sys
 import uuid
 
 ROOT = Path(__file__).resolve().parents[2]
+PREFIX_FILES = ('VERSION', '01-Core/Instruction-Priority.md', '01-Core/Mandatory-Rules.md')
 VERSION = (ROOT / 'VERSION').read_text().strip()
 REGISTRY = json.loads((ROOT / '06-Verification/Gates/gates.json').read_text())
 PHASES, FLAGS = REGISTRY['phases'], REGISTRY['flags']
 TARGETS = ('concept', 'functional_prototype', 'development_complete', 'release_candidate', 'launch_ready', 'live')
 METHODS = ('manual', 'automated_or_manual', 'reviewer', 'authority')
+RECOVERY_MAX_BYTES = 2048
 STATUSES = ('passed', 'failed', 'blocked', 'pending', 'unverified')
 EXCLUDED = {'.git', '.engineering', 'node_modules', '.venv', 'venv', '__pycache__', '.pytest_cache', '.mypy_cache'}
 
@@ -79,6 +81,33 @@ def integrity():
     errors.extend('Unexpected symbolic link: '+p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*') if p.is_symlink() and not any(x in {'.git','__pycache__'} for x in p.relative_to(ROOT).parts))
     actual = {p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*') if p.is_file() and not any(x in {'.git','__pycache__'} for x in p.relative_to(ROOT).parts)} - {'manifest.json'}
     errors.extend('Unlisted framework file: ' + p for p in sorted(actual - set(m['files'])))
+    return errors
+
+
+def policy_consistency(registry, schema):
+    """Check machine-readable definitions that must agree across the package."""
+    errors = []
+    properties = schema['properties']
+    phases = registry['phases']
+    if phases != properties['phase']['enum'] or len(phases) != len(set(phases)):
+        errors.append('Gate phases disagree with state schema or contain duplicates.')
+    if set(registry['flags']) != set(properties['flags']['required']):
+        errors.append('Gate flags disagree with state schema.')
+    if set(TARGETS) != set(properties['target']['enum']) - {'unset'}:
+        errors.append('Verifier targets disagree with state schema.')
+    if set(TARGETS) != set(properties['verified_delivery']['enum']) - {'unverified'}:
+        errors.append('Verified delivery labels disagree with verifier targets.')
+
+    seen = set()
+    for gate in registry['gates']:
+        gate_id = gate['id']
+        if gate_id in seen:
+            errors.append(f'Duplicate gate ID: {gate_id}')
+        seen.add(gate_id)
+        if gate['phase'] not in phases or gate['method'] not in METHODS:
+            errors.append(f'Invalid gate phase or evidence method: {gate_id}')
+        if set(gate['triggers']) - registry['flags'].keys() or set(gate['targets']) - set(TARGETS):
+            errors.append(f'Unknown gate trigger or target: {gate_id}')
     return errors
 
 
@@ -219,6 +248,42 @@ def gate_status(project,s,phase):
     return not missing,missing
 
 
+def recovery_summary(project, state):
+    """Bounded resume pointer without copying potentially private project prose."""
+    current_index = PHASES.index(state['phase'])
+    snapshot = fingerprint(project)
+    unresolved = []
+    for gate in checks(state):
+        if PHASES.index(gate['phase']) > current_index:
+            continue
+        status = evidence_status(project, state, gate, snapshot)
+        if status not in ('passed', 'not_applicable'):
+            unresolved.append({'id': gate['id'], 'status': status})
+
+    summary = {
+        'schema_version': 1,
+        'source': 'local_state',
+        'framework_version': VERSION,
+        'state_path': '.engineering/state.json',
+        'phase': state['phase'],
+        'target': state['target'] if state['target'] in TARGETS else 'unset',
+        'risk': state['risk'] if state['risk'] in ('routine','standard','consequential','critical') else 'unset',
+        'blocker_count': len(state['blockers']),
+        'unresolved_count': len(unresolved),
+        'unresolved': [],
+    }
+
+    def render():
+        return json.dumps(summary, ensure_ascii=True, separators=(',', ':')) + '\n'
+
+    for item in unresolved[:5]:
+        summary['unresolved'].append(item)
+        if len(render()) > RECOVERY_MAX_BYTES:
+            summary['unresolved'].pop()
+            break
+    return render()
+
+
 def record(project,s,id,status,evidence,note,origin='manual',exit_code=None):
     g=next((g for g in checks(s) if g['id']==id and g['active']),None)
     if not g: raise ValueError(f'Unknown or inactive check: {id}')
@@ -272,9 +337,19 @@ def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__)
     sub=p.add_subparsers(dest='action',required=True)
     sub.add_parser('integrity')
-    for action in ('init','status','check','advance','reopen','record','run','preflight'):
+    sub.add_parser('lint-conflicts')
+    prefix = sub.add_parser('stable-prefix')
+    prefix.add_argument('--against', type=Path, help='Require an exact match with the saved prefix.')
+    benchmark = sub.add_parser('benchmark')
+    benchmark.add_argument('--encoding', choices=['cl100k_base','o200k_base'], default='o200k_base')
+    benchmark.add_argument('--root', type=Path, default=ROOT)
+    assessor = sub.add_parser('grade')
+    assessor.add_argument('assessment', type=Path)
+    assessor.add_argument('--project', type=Path, default=Path.cwd())
+    for action in ('init','status','recovery','check','advance','reopen','record','run','preflight'):
         a=sub.add_parser(action)
         a.add_argument('--project',type=Path,default=Path.cwd())
+        if action=='recovery': a.add_argument('--handoff', type=Path)
         if action in ('check','reopen'): a.add_argument('--phase',choices=PHASES,required=action=='reopen')
         if action=='reopen': a.add_argument('--reason',required=True)
         if action in ('record','run'): a.add_argument('--id',required=True)
@@ -287,6 +362,41 @@ def main(argv=None):
     try:
         if args.action=='integrity':
             errors=integrity(); print('\n'.join(errors) if errors else f'Framework integrity passed: {VERSION} (local manifest only).'); return int(bool(errors))
+        if args.action in ('lint-conflicts','stable-prefix','benchmark','grade') or (args.action=='recovery' and args.handoff):
+            errors = integrity()
+            if errors:
+                raise ValueError('; '.join(errors))
+            if args.action=='stable-prefix':
+                data = b'\n'.join((ROOT/path).read_bytes() for path in PREFIX_FILES)
+                if args.against is not None and args.against.read_bytes() != data:
+                    raise ValueError('Saved prefix differs from the pinned framework block.')
+                sys.stdout.buffer.write(data)
+                return 0
+            if args.action=='benchmark':
+                return subprocess.call([sys.executable, str(ROOT/'11-CLI/Benchmarks/measure_context.py'),
+                                        '--encoding', args.encoding, '--root', str(args.root)])
+            import v4_checks
+            if args.action=='lint-conflicts':
+                errors = policy_consistency(REGISTRY, load(ROOT/'06-Verification/Schemas/state.schema.json'))
+                findings = errors + v4_checks.lint_conflicts(ROOT)
+                print('\n'.join(findings) if findings else 'No conflicts found in structured policy or explicit directive patterns.')
+                return int(bool(findings))
+            if args.action=='recovery':
+                handoff = load(args.handoff)
+                payload = v4_checks.bounded_handoff(handoff)
+                expected = hashlib.sha256(b'\n'.join((ROOT/path).read_bytes() for path in PREFIX_FILES)).hexdigest()
+                if handoff['cache_prefix_hash'] != expected:
+                    raise ValueError('Handoff core prefix hash differs from the pinned framework block.')
+                sys.stdout.buffer.write(payload.encode('utf-8'))
+                return 0
+            project = args.project.resolve()
+            if not project.is_dir() or project.is_relative_to(ROOT):
+                raise ValueError('Use a separate existing project directory.')
+            findings = v4_checks.grade(load(args.assessment), project, safe_path, sha)
+            print('Evidence and recorded checks: '+('NEEDS REVIEW' if findings else 'CONSISTENT'))
+            if findings: print('\n'.join(findings))
+            print('The verifier does not certify comprehension, release readiness or intent correctness.')
+            return int(bool(findings))
         project=args.project.resolve()
         if args.action=='init':
             if integrity(): raise ValueError('Framework integrity failed.')
@@ -296,6 +406,9 @@ def main(argv=None):
         if errors: raise ValueError('; '.join(errors))
         s=load(state_path(project)); errors=validate(s)
         if errors: raise ValueError('; '.join(errors))
+        if args.action=='recovery':
+            sys.stdout.buffer.write(recovery_summary(project, s).encode('ascii'))
+            return 0
         if args.action=='status':
             snap=fingerprint(project)
             print(f"Phase: {s['phase']} | Target: {s['target']} | Risk: {s['risk']}")
@@ -323,7 +436,7 @@ def main(argv=None):
             # Clear retired/unknown criteria as well: never revive records removed from scope.
             known={g['id']:g for g in checks(s)}
             old={id:s['records'].pop(id) for id in list(s['records']) if id not in known or PHASES.index(known[id]['phase'])>=PHASES.index(args.phase)}
-            s['history'].append(dict(event='reopen',phase=args.phase,reason=args.reason,old_records=old,time=now()))
+            s['history'].append(dict(event='reopen',phase=args.phase,reason=args.reason,old_records=old,time=now(),prefix_recheck_required=True))
             s['phase']=args.phase; s['verified_delivery']='unverified'; save(state_path(project),s); print(f'Reopened {args.phase} and later checks.'); return 0
         phase=args.phase if args.action=='check' and args.phase else s['phase']
         ok,missing=gate_status(project,s,phase)

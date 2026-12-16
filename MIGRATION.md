@@ -1,3 +1,9 @@
+# V3 to V4
+
+Keep an active V3 installation pinned. Use a fresh V4 copy for new work. V4 uses the same phase names and project gate model, with version-bound state. To migrate a gated V3 project, keep its state and evidence archived, initialise under V4, reconcile actual scope and source, and re-record current evidence. The optional task assessment record is separate from the existing project state and does not advance gates.
+
+The original V3 standalone package remains installed independently. Use the new standalone skill for self-contained V4 guidance. A focused UI audit is available separately.
+
 # V2 to V3
 
 Install the V3 package in a fresh directory. Keep the V2 copy and its project evidence for active work. If you move a gated project to V3, set aside the V2 state, initialise V3 state, reconcile current scope/risk/authority and re-record current evidence under V3. The verifier rejects a version mismatch. Formal gate definitions and state schema are unchanged.

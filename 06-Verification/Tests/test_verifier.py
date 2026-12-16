@@ -1,4 +1,5 @@
 import importlib.util
+import json
 from pathlib import Path
 import sys
 import tempfile
@@ -33,6 +34,35 @@ class GateTests(unittest.TestCase):
     def status(self, id):
         g = next(g for g in v.checks(self.s) if g['id'] == id)
         return v.evidence_status(self.p, self.s, g, v.fingerprint(self.p))
+
+    def test_recovery_reports_current_unresolved_gate_without_private_text(self):
+        self.s['phase'] = 'Verification'
+        self.s['blockers'] = ['Private blocker text']
+        self.mark('REQ-01')
+        (self.p / 'source.txt').write_text('changed')
+        for gate in v.checks(self.s):
+            if gate['active'] and gate['id'] != 'REQ-01' and gate['phase'] != 'Release':
+                self.mark(gate['id'])
+        state_before = v.state_path(self.p).read_bytes()
+        text = v.recovery_summary(self.p, self.s)
+        summary = json.loads(text)
+        self.assertEqual(summary['source'], 'local_state')
+        self.assertEqual(summary['blocker_count'], 1)
+        self.assertEqual(summary['unresolved'], [{'id':'REQ-01','status':'stale'}])
+        self.assertNotIn('Private blocker text', text)
+        self.assertEqual(v.state_path(self.p).read_bytes(), state_before)
+
+    def test_recovery_keeps_counts_when_ids_exceed_the_output_budget(self):
+        self.s['phase'] = 'Verification'
+        self.s['criteria'] = [{'id':'REQ-' + 'x'*3000,'title':'Long ID','method':'manual'}]
+        for gate in v.checks(self.s):
+            if gate['active'] and not gate['id'].startswith('REQ-') and gate['phase'] != 'Release':
+                self.mark(gate['id'])
+        text = v.recovery_summary(self.p, self.s)
+        summary = json.loads(text)
+        self.assertLessEqual(len(text.encode('ascii')), 2048)
+        self.assertEqual(summary['unresolved_count'], 1)
+        self.assertEqual(summary['unresolved'], [])
 
     def test_manifest(self):
         self.assertEqual(v.integrity(), [])
