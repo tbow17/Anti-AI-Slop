@@ -24,6 +24,13 @@ class RouterTests(unittest.TestCase):
         self.assertEqual(self.cli(*args,'--compact','--json').returncode,2)
 
     def test_invalid_limit(self): self.assertNotEqual(self.cli('find','button','--limit','100').returncode,0)
+    def test_stable_prefix_matches_pinned_files_exactly(self):
+        paths=('VERSION','01-Core/Instruction-Priority.md','01-Core/Mandatory-Rules.md')
+        expected=b'\n'.join((ROOT/path).read_bytes() for path in paths)
+        result=subprocess.run([sys.executable,str(CLI),'stable-prefix'],capture_output=True)
+        self.assertEqual(result.returncode,0,result.stderr)
+        self.assertEqual(result.stdout,expected)
+
     def test_doctor(self): self.assertEqual(self.cli('doctor').returncode,0)
     def test_install_and_no_overwrite(self):
         with tempfile.TemporaryDirectory() as d:

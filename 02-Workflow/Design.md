@@ -3,6 +3,8 @@
 ## Before and during work
 Specify technical boundaries and failure modes. If a UI exists, develop a subject-specific creative brief; inspect rendered references and explore distinct directions proportionately.
 
+Record the [Design Read](Design-Read.md) before writing or modifying UI.
+
 ## Consult now
 03-Standards/Architecture/Architecture.md. Only for human-facing interaction, consult 03-Standards/Accessibility/Accessibility.md; only for visual work, consult 05-Design-System/README.md and its applicable creative/anti-slop cards. For non-visual work, skip the design library and frontend resources. If a frontend component is needed, search the frontend library before inventing or importing it. Adapt to the chosen direction; do not use templates as a substitute for creative research. Also consult any newly triggered standard; recover truncated content.
 

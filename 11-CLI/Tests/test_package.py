@@ -1,4 +1,5 @@
 """Validate portable package links, entry points, indexes, and install failure paths."""
+import copy
 import importlib.util
 import json
 from pathlib import Path
@@ -39,6 +40,20 @@ class PackageTests(unittest.TestCase):
             self.assertTrue(set(gate['triggers'])<=set(gates['flags'])); self.assertIn(gate['phase'],gates['phases'])
         for phase in gates['phases']:
             self.assertTrue((ROOT/'02-Workflow'/f'{phase}.md').read_text().strip().endswith('**END OF PHASE CARD**'))
+
+    def test_policy_consistency_detects_conflicting_structured_definitions(self):
+        spec=importlib.util.spec_from_file_location('policy_verifier',ROOT/'06-Verification/Checks/verify.py')
+        verifier=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(verifier)
+        schema=json.loads((ROOT/'06-Verification/Schemas/state.schema.json').read_text(encoding='utf-8'))
+        self.assertEqual(verifier.policy_consistency(verifier.REGISTRY,schema),[])
+        registry=copy.deepcopy(verifier.REGISTRY)
+        registry['gates'].append(dict(registry['gates'][0],targets=['unrecognised']))
+        schema['properties']['verified_delivery']['enum'].remove('live')
+        errors=verifier.policy_consistency(registry,schema)
+        self.assertTrue(any('delivery labels' in error for error in errors))
+        self.assertTrue(any('Duplicate gate ID' in error for error in errors))
+        self.assertTrue(any('Unknown gate trigger or target' in error for error in errors))
 
     def test_svg_assets_parse(self):
         files=list((ROOT/'08-Frontend-Library').rglob('*.svg'))

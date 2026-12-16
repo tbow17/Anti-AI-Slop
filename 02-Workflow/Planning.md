@@ -3,6 +3,8 @@
 ## Before and during work
 Define measurable acceptance criteria, delivery target, interfaces, task order, authority, applicable risk controls and test methods. Create project-specific checks; no preset project profiles.
 
+For work with dependencies, record subgoals and exit checks in the existing plan. See [subgoal graph](Subgoal-Graph.md).
+
 ## Consult now
 03-Standards/Architecture/Architecture.md; Security, Data, Performance and Testing modules when triggered. Also consult any newly triggered standard; recover truncated content.
 

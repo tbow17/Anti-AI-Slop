@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Anti-AI-Slop recovery pointer",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "source": {
+      "const": "local_state"
+    },
+    "framework_version": {
+      "type": "string"
+    },
+    "state_path": {
+      "const": ".engineering/state.json"
+    },
+    "phase": {
+      "enum": [
+        "Initialisation",
+        "Research",
+        "Planning",
+        "Design",
+        "Implementation",
+        "Verification",
+        "Review",
+        "Completion",
+        "Release"
+      ]
+    },
+    "target": {
+      "enum": [
+        "unset",
+        "concept",
+        "functional_prototype",
+        "development_complete",
+        "release_candidate",
+        "launch_ready",
+        "live"
+      ]
+    },
+    "risk": {
+      "enum": [
+        "unset",
+        "routine",
+        "standard",
+        "consequential",
+        "critical"
+      ]
+    },
+    "blocker_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "unresolved_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "unresolved": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "unverified",
+              "failed",
+              "blocked",
+              "stale"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "source",
+    "framework_version",
+    "state_path",
+    "phase",
+    "target",
+    "risk",
+    "blocker_count",
+    "unresolved_count",
+    "unresolved"
+  ]
+}

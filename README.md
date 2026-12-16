@@ -1,16 +1,18 @@
-# Anti-AI-Slop V3
+# Anti-AI-Slop V4
 
-**Version 3.0.0** | Portable Agent Skill and engineering framework.
+**Version 4.0.0** | Portable Agent Skill and engineering framework.
 
 A model-independent, technology-independent engineering operating framework. It combines concise operating rules, contextual standards, resource discovery, deliberate design and evidence-based verification. It applies to any software task, scaling obligations by actual characteristics and consequences rather than preset project categories.
 
 ## Start
 
-For a single-file version, give your assistant the [standalone SKILL.md](standalone/anti-ai-slop/SKILL.md) or use the [standalone skill ZIP](https://github.com/tbow17/Anti-AI-Slop/releases/download/v3.0.0/anti-ai-slop-standalone.zip) for custom-skill upload. It includes the workflow, design and verification guidance. Use the full package below for the verifier, specialist guidance and resource library.
+For a single-file version, give your assistant the [standalone SKILL.md](standalone/anti-ai-slop/SKILL.md) or use the [standalone skill ZIP](https://github.com/tbow17/Anti-AI-Slop/releases/download/V4.0.0/anti-ai-slop-standalone.zip) for custom-skill upload. It includes the workflow, design and verification guidance. Use the full package below for the verifier, specialist guidance and resource library.
 
-Download the [V3 skill ZIP](https://github.com/tbow17/Anti-AI-Slop/releases/download/v3.0.0/anti-ai-slop-v3.0.0.zip) from the release. Upload it where your host supports custom skills, or make the extracted folder accessible and ask your agent to use [SKILL.md](SKILL.md). Follow the [installation guide](10-Installation/README.md) for supported setup paths.
+Download the [V4 skill ZIP](https://github.com/tbow17/Anti-AI-Slop/releases/download/V4.0.0/anti-ai-slop-v4.0.0.zip) for this version. The [V3 skill ZIP](https://github.com/tbow17/Anti-AI-Slop/releases/download/v3.0.0/anti-ai-slop-v3.0.0.zip) remains available for pinned V3 projects. Upload a skill ZIP where your host supports custom skills, or make the extracted folder accessible and ask your agent to use [SKILL.md](SKILL.md). Follow the [installation guide](10-Installation/README.md) for supported setup paths.
 
 Routine local changes use the skill card and a targeted check. Larger, uncertain or consequential work follows the [full workflow](START_HERE.md), with phase cards, project records and evidence gates. Pin the version for each project and keep the framework separate from application files and project records.
+
+Use the [focused UI audit skill](standalone/anti-slop-audit/SKILL.md) when you only need a critique of an existing interface or its copy. For maintainers and host integrators, see the [context guide](CONTEXT-GUIDE.md) and [benchmark](BENCHMARKS.md).
 
 ## Structure
 
@@ -47,6 +49,10 @@ See [verification usage](06-Verification/README.md) for configuration, risk acti
 ## Working records
 
 Use one project-local `.engineering/state.json` and evidence files. Keep secrets, personal data and restricted artefacts out. Separate canonical framework, project evidence and reusable knowledge. A significant change to scope, relevant code or dependencies may invalidate prior evidence. Record real results and preserve meaningful Git checkpoints. Commit state only if appropriate for the project's confidentiality rules; do not publish sensitive evidence.
+
+## V4 additions
+
+Start with [engineering workflow](02-Workflow/engineering-workflow.md) for consequential implementation or the [focused audit](02-Workflow/anti-slop-audit.md) for review. See the [V4 specification](V4-SPEC.md), [migration notes](MIGRATION.md) and [benchmark](BENCHMARKS.md) for implementation and measurement boundaries.
 
 ## Validation
 

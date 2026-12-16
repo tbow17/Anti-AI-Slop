@@ -13,6 +13,7 @@ def check_integrity():
     verifier=module('aas_verify',VERIFIER)
     errors=verifier.integrity()
     if errors: raise ValueError('; '.join(errors))
+    return verifier
 
 
 def resource_index():
@@ -20,7 +21,11 @@ def resource_index():
 
 
 def check_package():
-    check_integrity()
+    verifier = check_integrity()
+    schema = verifier.load(ROOT/'06-Verification/Schemas/state.schema.json')
+    errors = verifier.policy_consistency(verifier.REGISTRY, schema)
+    if errors:
+        raise ValueError('; '.join(errors))
     return resource_index().entries()
 
 def install(destination):
@@ -42,7 +47,7 @@ def install(destination):
 
 def main(argv=None):
     args=list(sys.argv[1:] if argv is None else argv)
-    forward={'init':'init','status':'status','verify':'check','advance':'advance','record':'record','run':'run','reopen':'reopen','preflight':'preflight'}
+    forward={'init':'init','status':'status','recovery':'recovery','verify':'check','advance':'advance','record':'record','run':'run','reopen':'reopen','preflight':'preflight','stable-prefix':'stable-prefix','benchmark':'benchmark','lint-conflicts':'lint-conflicts','grade':'grade'}
     if args and args[0] in forward:
         return subprocess.call([sys.executable,str(VERIFIER),forward[args[0]],*args[1:]])
     p=argparse.ArgumentParser(description=__doc__,epilog='Verifier commands: '+', '.join(forward)+'. Run each with --help.')
