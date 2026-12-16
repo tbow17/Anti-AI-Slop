@@ -6,6 +6,8 @@ A model-independent, technology-independent engineering operating framework. It 
 
 ## Start
 
+For a single-file version, give your assistant the [standalone SKILL.md](standalone/anti-ai-slop/SKILL.md) or use the [standalone skill ZIP](https://github.com/tbow17/Anti-AI-Slop/releases/download/v3.0.0/anti-ai-slop-standalone.zip) for custom-skill upload. It includes the workflow, design and verification guidance. Use the full package below for the verifier, specialist guidance and resource library.
+
 Download the [V3 skill ZIP](https://github.com/tbow17/Anti-AI-Slop/releases/download/v3.0.0/anti-ai-slop-v3.0.0.zip) from the release. Upload it where your host supports custom skills, or make the extracted folder accessible and ask your agent to use [SKILL.md](SKILL.md). Follow the [installation guide](10-Installation/README.md) for supported setup paths.
 
 Routine local changes use the skill card and a targeted check. Larger, uncertain or consequential work follows the [full workflow](START_HERE.md), with phase cards, project records and evidence gates. Pin the version for each project and keep the framework separate from application files and project records.
