@@ -13,6 +13,16 @@ class RouterTests(unittest.TestCase):
     def test_no_hit(self): self.assertEqual(m.search('zzzznotathing'),[])
     def test_category(self): self.assertTrue(all(e['category']=='asset' for e in m.search('icon',category='asset')))
     def test_json(self): self.assertEqual(self.cli('find','button','--json').returncode,0); self.assertTrue(json.loads(self.cli('find','button','--json').stdout))
+    def test_compact_preserves_rank_and_routes_with_less_output(self):
+        args=('find','button','--limit','3')
+        compact=self.cli(*args,'--compact')
+        self.assertEqual(compact.returncode,0,compact.stderr)
+        hits=json.loads(self.cli(*args,'--json').stdout)
+        expected=[f"{hit['id']} | {hit['name']} | {hit['status']} | {hit.get('path',hit['source'])}" for hit in hits]
+        self.assertEqual(compact.stdout.splitlines(),expected)
+        self.assertLess(len(compact.stdout),len(self.cli(*args).stdout))
+        self.assertEqual(self.cli(*args,'--compact','--json').returncode,2)
+
     def test_invalid_limit(self): self.assertNotEqual(self.cli('find','button','--limit','100').returncode,0)
     def test_doctor(self): self.assertEqual(self.cli('doctor').returncode,0)
     def test_install_and_no_overwrite(self):

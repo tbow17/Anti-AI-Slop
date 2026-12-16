@@ -57,6 +57,7 @@ class PackageTests(unittest.TestCase):
             card=dest/'01-Core/Mandatory-Rules.md';card.write_text('tampered',encoding='utf-8')
             self.assertNotEqual(call('doctor').returncode,0)
             self.assertNotEqual(call('find','button').returncode,0)
+            self.assertNotEqual(call('find','button','--compact').returncode,0)
             project=Path(d)/'project';project.mkdir()
             self.assertNotEqual(call('init','--project',str(project)).returncode,0)
             self.assertFalse((project/'.engineering/state.json').exists())

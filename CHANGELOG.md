@@ -1,3 +1,10 @@
+# 3.0.0
+
+- Added a short skill entry path for tightly scoped, verifiable local changes. Existing gated work and changes with material uncertainty or consequences still use the full workflow.
+- Added compact resource results and removed repeat index validation within a search call.
+- Pinned Git checkout line endings for byte-exact verification on Windows and published a versioned, upload-ready skill ZIP.
+- Documented findings from V2 usage and comparison with other skills, plus a repeatable evaluation plan.
+
 # Draft.8 — specialist motion and media references
 
 Added seven candidate repositories from the owner's RandomAI video link, with individual adoption cards, metadata, routing, licence leads and a search regression test. Upstream repository metadata checked; no code copied, installed or executed. Core unchanged.

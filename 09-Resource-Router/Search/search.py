@@ -36,10 +36,11 @@ def words(s):
 
 def search(query, category=None, limit=5):
     if not 1<=limit<=20: raise ValueError('Limit must be 1–20.')
+    resources=entries()
     q=words(query)
     if not q: return []
     ranked=[]
-    for e in entries():
+    for e in resources:
         if category and e['category']!=category: continue
         n=words(e['name']); t=words(' '.join(e.get('tags',[]))); p=words(e['purpose']); overlap=q & (n|t|p)
         if not overlap: continue

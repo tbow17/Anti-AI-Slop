@@ -1,3 +1,31 @@
+# 3.0.0 — 16 December 2026
+
+## Windows validation
+
+- Python 3.15.2, standard-library suites. Verifier **35 passed, 1 skipped**. CLI and package **25 passed**, including the draft.7 and draft.8 resource routing tests, compact ranking and tamper rejection. Windows symlink creation was unavailable (error 1314).
+- Chromium via Chrome 159.0.8154.59 and Playwright 1.66.0. **34 component previews passed** at 320, 390, 768 and 1440 px. This covers local previews and their existing smoke assertions.
+- The installed copy passed manifest validation, discovery metadata validation and the Codex skill validator. `doctor` checked all **254 indexed entries**. Integrity verifies package bytes. Index validation covers metadata and local paths.
+
+## Token measurements
+
+Counts use tiktoken 0.14.0 with `o200k_base`, summing each instruction file separately. V2 baseline is draft.8 at `4b76c40`. Startup includes the entry, version and initial core cards before the first phase. CLI figures count stdout only.
+
+| Context supplied | Before | After | Reduction |
+| --- | ---: | ---: | ---: |
+| Startup for a routine local change | 3,147 | 367 | 88% |
+| Full workflow startup | 3,147 | 3,042 | 3% |
+| Three resource results, summed across three queries | 407 | 244 | 40% |
+
+Search queries were `primary action button`, `accessibility manual` and `dropdown menu morph`, each with `--limit 3`. The comparison uses normal output and the opt-in compact output. These are instruction and output sizes. Provider billing, cached tokens, end-to-end tool context and total task usage remain unmeasured.
+
+## Independent forward tests
+
+- V2 draft.8, same Python bug in a fresh session: the agent reproduced the same failure and passed both existing tests. The source change was limited to the same function. It reported consulting 31 framework files including excerpts and created a state file and three evidence files to complete the gated workflow.
+- V3, small Python bug: the agent read only `SKILL.md`, reproduced the assertion failure, changed only the affected function and passed both existing tests. No verifier state was created.
+- V3, checkout planning: the agent chose the full workflow, loaded applicable interface, financial and release checks, and kept launch readiness blocked with no checkout source or authorised payment test environment. This was a planning test.
+
+App upload, implicit discovery, long-session behavior, macOS, Firefox and WebKit remain unverified for V3. The trials establish observed behavior on these prompts. See [V3 review and evaluation](V3-REVIEW.md) for a broader comparison protocol.
+
 # Draft.8 update — 13 December 2026
 
 Seven external motion/media references added. Upstream repository metadata, duplicate IDs/URLs, new local paths, equivalent search ranking and updated manifest hashes checked. Python regression added, not executed in the connector environment. No upstream runtime, browser, security or licence audit claimed. Prior tests below retain their original scope.
